@@ -1,9 +1,9 @@
 In order to work on LocalSupport, please fork and clone the project.
 
-1) fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
-2) clone the new forked repo onto your dev machine
-3) run bundle update to get and the gems
-4) run rake:db:migrate to get the database set up
+1. fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
+1. clone the new forked repo onto your dev machine
+1. run bundle update to get and the gems
+1. run rake:db:migrate to get the database set up
 
 and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  Also you should run the specs and cucumber features to make sure your installation is solid:
 
