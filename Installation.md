@@ -29,3 +29,6 @@ I cloned the latest code on the github repo and running bundle install --without
 As is suggested by starfry's comment on stackoverflow [http://stackoverflow.com/questions/12159402/should-i-use-rake-spec-or-rspec-cant-get-rake-spec-to-work ](http://stackoverflow.com/questions/12159402/should-i-use-rake-spec-or-rspec-cant-get-rake-spec-to-work )         
 
  ... it seems to use development db when you run via spec
+
+As per the documentation for [rspec-rails](https://www.relishapp.com/rspec/rspec-rails/docs),
+  > It needs to be in the :development group to expose generators and rake tasks without having to type RAILS_ENV=test.
