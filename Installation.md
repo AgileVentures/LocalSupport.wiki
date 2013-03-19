@@ -7,7 +7,7 @@ In order to work on LocalSupport, please fork and clone the project.
 
 and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  Also you should run the specs and cucumber features to make sure your installation is solid:
 
-bundle exec rake rspec
+bundle exec rake spec
 bundle exed rake cucumber
 
 and then when you start any BDD or TDD ensure autotest is running in the background:
