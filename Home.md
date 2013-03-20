@@ -1,1 +1,1 @@
-[Installation notes](install)
+[Installation notes](wiki/installation)
