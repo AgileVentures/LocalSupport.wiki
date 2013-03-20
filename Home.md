@@ -1,1 +1,1 @@
-Welcome to the LocalSupport wiki!
+[Installation notes](install)
