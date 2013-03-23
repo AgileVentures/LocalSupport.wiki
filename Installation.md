@@ -2,21 +2,21 @@ In order to work on LocalSupport, please fork and clone the project.
 
 1. fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
 1. clone the new forked repo onto your dev machine
-1. run bundle update to get and the gems
-1. run rake:db:migrate to get the database set up
+1. run `bundle update` to get the gems
+1. run `rake db:migrate` to get the database set up
 
 and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  Also you should run the specs and cucumber features to make sure your installation is solid:
 
-bundle exec rake spec
-bundle exed rake cucumber
+    bundle exec rake spec
+    bundle exec rake cucumber
 
 and then when you start any BDD or TDD ensure autotest is running in the background:
 
-bundle exec rake autotest
+    bundle exec rake autotest
 
 You will likely encounter this error:
 
-Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
+    Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
 
 Resolution described here: [http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306](http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306)
 
