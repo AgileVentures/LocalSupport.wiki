@@ -32,3 +32,11 @@ As is suggested by starfry's comment on stackoverflow [http://stackoverflow.com/
 
 As per the documentation for [rspec-rails](https://www.relishapp.com/rspec/rspec-rails/docs),
   > It needs to be in the :development group to expose generators and rake tasks without having to type RAILS_ENV=test.
+
+Another issue that has been encountered is the following:
+
+lack of JS runtime when running rake db:create' to the project 'LocalSupport'.
+
+The following stackoverflow link contains the solution which is to add the execjs and therubyracer gems to the Gemfile, although we are not yet clear why this error sometimes crops up ...
+
+[http://stackoverflow.com/questions/9057475/rake-dbcreate-could-not-find-a-javascript-runtime](http://stackoverflow.com/questions/9057475/rake-dbcreate-could-not-find-a-javascript-runtime)
