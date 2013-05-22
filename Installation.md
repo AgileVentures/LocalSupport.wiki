@@ -5,7 +5,8 @@ In order to work on LocalSupport, please fork and clone the project.
 1. run `bundle install` to get the gems
 1. run `rake db:migrate` to get the database set up
 
-and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  Also you should run the specs and cucumber features to make sure your installation is solid:
+and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  Also you should run the specs and cucumber features to make sure your installation is solid. For confidence, you shall prepare the test database first by running
+`rake db:test:prepare`, then run tests using following commands:
 
     bundle exec rake spec
     bundle exec rake cucumber
