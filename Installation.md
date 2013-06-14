@@ -41,3 +41,9 @@ lack of JS runtime when running rake db:create' to the project 'LocalSupport'.
 The following stackoverflow link contains the solution which is to add the execjs and therubyracer gems to the Gemfile, although we are not yet clear why this error sometimes crops up ...
 
 [http://stackoverflow.com/questions/9057475/rake-dbcreate-could-not-find-a-javascript-runtime](http://stackoverflow.com/questions/9057475/rake-dbcreate-could-not-find-a-javascript-runtime)
+
+
+
+In case the issue with installing capybara-webkit gem is encountered, you shall run: 
+    `sudo apt-get install libqtwebkit-dev`
+to install required packages. After that try running bundle install again. 
