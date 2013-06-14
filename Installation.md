@@ -42,8 +42,9 @@ The following stackoverflow link contains the solution which is to add the execj
 
 [http://stackoverflow.com/questions/9057475/rake-dbcreate-could-not-find-a-javascript-runtime](http://stackoverflow.com/questions/9057475/rake-dbcreate-could-not-find-a-javascript-runtime)
 
+### capybara-webkit gem
 
+The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu, run: 
 
-In case the issue with installing capybara-webkit gem is encountered, you shall run: 
-    `sudo apt-get install libqtwebkit-dev`
-to install required packages. After that try running bundle install again. 
+    sudo apt-get install libqtwebkit-dev
+For other platforms, see http://qt-project.org/downloads . After that try running `bundle install` again. 
