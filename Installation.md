@@ -2,7 +2,7 @@ In order to work on LocalSupport, please fork and clone the project.
 
 1. fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
 1. clone the new forked repo onto your dev machine
-1. install Qt webkit headers - [details](#capybara-webkit-gem)  (needed by capybara-webkit)
+1. install Qt webkit headers - see [capybara-webkit gem below](#capybara-webkit-gem)  
 1. run `bundle install` to get the gems
 1. run `rake db:migrate` to get the database set up
 
