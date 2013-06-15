@@ -49,3 +49,17 @@ The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit
 
     sudo apt-get install libqtwebkit-dev
 For other platforms, see http://qt-project.org/downloads . After that try running `bundle install` again. 
+
+### Warning: Nokogiri was built against LibXML version 2.8.0, but has dynamically loaded 2.9.0
+
+You will likely encounter this warning while running the specs and features.
+To solve this you need to run 
+
+     bundle exec gem prisitine nokogiri
+
+What this basically does is that it recompiles the gem's C extensions. While running this, if you face the error
+     ... you dont have write permissions ...
+
+Run the command with sudo
+
+     sudo bundle exec gem prisitine nokogiri
