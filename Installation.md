@@ -48,7 +48,12 @@ The following stackoverflow link contains the solution which is to add the execj
 The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise penguin", or later, run: 
 
     sudo apt-get install libqtwebkit-dev
-For other platforms, see http://qt-project.org/downloads . After that try running `bundle install` again. 
+
+If you have an older version of Ubuntu, you can install a new version from scratch, or upgrade with `sudo do-release-upgrade`.  If on Amazon EC2, see (this article)[http://gregrickaby.com/safely-update-an-ubuntu-ec2-instance-on-amazon-aws/]
+
+For other platforms, see http://qt-project.org/downloads . 
+
+After that try running `bundle install` again. 
 
 ### Warning: Nokogiri was built against LibXML version 2.8.0, but has dynamically loaded 2.9.0
 
