@@ -1,4 +1,4 @@
-* [Local Support Open Source Project](wiki/LocalSupport)
+* [Local Support Open Source Project](LocalSupport)
 * [Programming Team](wiki/ProgrammingTeam)
 * [Customer (Voluntary Action Harrow)](wiki/Customer)
 * [Project Management](wiki/ProjectManagement)
