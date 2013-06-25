@@ -1,10 +1,10 @@
 The initial alpha version of the system can still be seen here:
 
-* [http://harrowcn-staging-us.herokuapp.com](http://harrowcn-staging-us.herokuapp.com)
+* [http://harrowcn-production-us.herokuapp.com](http://harrowcn-production-us.herokuapp.com)
 
 An intermediate interation is available here:
 
-* [http://harrowcn-production-us.herokuapp.com](http://harrowcn-production-us.herokuapp.com)
+* [http://harrowcn-staging-us.herokuapp.com](http://harrowcn-staging-us.herokuapp.com)
 
 The staging version of the site can be seen here:
 
