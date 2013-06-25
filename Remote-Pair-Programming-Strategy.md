@@ -17,3 +17,7 @@ Although many of our team members have bandwidth limitations, so we do hope to e
 
 [http://www.youtube.com/playlist?list=PLjbL0BCR04Q1-x5p5L5V11Vm58VlTgPzw](http://www.youtube.com/playlist?list=PLjbL0BCR04Q1-x5p5L5V11Vm58VlTgPzw)
 
+Pair Programming hookup is achieved through the Skype chat rooms, occasionally Google Events, and a couple of pairing calendars we've been experimenting with:
+
+* [http://tansaku.github.com/PairProgrammingScheduler](http://tansaku.github.com/PairProgrammingScheduler)
+* [https://sites.google.com/site/saasellsprojects/pair-programming-calendar](https://sites.google.com/site/saasellsprojects/pair-programming-calendar)
