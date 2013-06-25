@@ -1,7 +1,7 @@
-* Local Support Open Source Project
-* Programming Team
-* Customer (Voluntary Action Harrow)
-* Project Management
-* Remote Pair Programming Strategy
-* Heroku Deployed Sites
-* Future Plans
+* [Local Support Open Source Project](wiki/LocalSupport)
+* [Programming Team](wiki/ProgrammingTeam)
+* [Customer (Voluntary Action Harrow)](wiki/Customer)
+* [Project Management](wiki/ProjectManagement)
+* [Remote Pair Programming Strategy](wiki/RemotePairProgrammingStrategy)
+* [Heroku Deployed Sites](wiki/HerokuDeployedSites)
+* [Future Plans](wiki/FuturePlans)
