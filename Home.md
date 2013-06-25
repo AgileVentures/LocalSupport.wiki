@@ -1,4 +1,4 @@
-* [Project Overview](wiki/ProjectOverview)
+* [Project Overview](wiki/Project-Overview)
 
 * [Installation notes](wiki/installation)
 
