@@ -1,7 +1,7 @@
 * [Local Support Open Source Project](LocalSupport)
 * [Programming Team](ProgrammingTeam)
 * [Customer (Voluntary Action Harrow)](Customer)
-* [Project Management](wiki/ProjectManagement)
+* [Project Management](ProjectManagement)
 * [Remote Pair Programming Strategy](RemotePairProgrammingStrategy)
 * [Heroku Deployed Sites](HerokuDeployedSites)
 * [Future Plans](FuturePlans)
