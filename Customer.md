@@ -4,9 +4,9 @@ Voluntary Action Harrow (VAH) is a co-operative non-profit group that supports t
 
 A number of charities were initially approached as part of a co-ordinated effort to find clients for "unofficial" EdX SaaS class projects.  Those efforts were co-ordinated through this spreadsheet and letter template:
 
-[Co-ordination Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0Aq72y9iq5_1UdDBCdnIwYkhjVWFFc0UyWjM3UE1SN3c#gid=0)
+* [Co-ordination Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0Aq72y9iq5_1UdDBCdnIwYkhjVWFFc0UyWjM3UE1SN3c#gid=0)
 
-[Letter Template](https://www.edx.org/courses/BerkeleyX/CS169.1x/2012_Fall/wiki/CS169.1x/non-profit-recruitment-letter/)
+* [Letter Template](https://www.edx.org/courses/BerkeleyX/CS169.1x/2012_Fall/wiki/CS169.1x/non-profit-recruitment-letter/)
 
 VAH was never contacted directly.  Their office is next to Harrow Bereavement Counselling (HBC) who were contacted, and VAH then contacted the project team directly.
 
