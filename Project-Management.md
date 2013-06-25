@@ -15,6 +15,6 @@ A Google Site was initially set up to replace the EdX wiki pages that were being
 
 The Google group provides mailing list functionality which some team members preferred, although the Skype text chat room seems to be the key channel for communication.  YouTube playlists are used to created an archive of recordings of all client meetings, team meetings and pair programming sessions.
 
-There is also a Google Community which is used to register events such as weekly meetings and of course GitHub stores all the project code, while Heroku is used to host the live RoR sites.
+There is also a Google Community which is used to register events such as weekly meetings and of course GitHub stores all the project code (and this wiki), while Heroku is used to host the live RoR sites.
 
 Responsibility for transcription of meeting notes is rotated through the team members.
