@@ -18,3 +18,8 @@ The Google group provides mailing list functionality which some team members pre
 There is also a Google Community which is used to register events such as weekly meetings and of course GitHub stores all the project code (and this wiki), while Heroku is used to host the live RoR sites.
 
 Responsibility for transcription of meeting notes is rotated through the team members.
+
+
+***
+
+[Previous (Customer (Voluntary Action Harrow))](Customer) ::: [Next (Remote Pair Programming Strategy)](Remote-Pair-Programming-Strategy)
