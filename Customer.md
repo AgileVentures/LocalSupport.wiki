@@ -13,4 +13,8 @@ VAH was never contacted directly.  Their office is next to Harrow Bereavement Co
 The Local Support project has weekly meetings with VAH and as been doing so for over 20 weeks now.  After 10 weeks of exploratory meetings efforts focused on a directory service for local non-profits, and the Local Support Rails app began development.
 
 
+***
+[Back (Programming Team)](Programming-Team) ::: [Next (Project Management)](Project-Management)
+
+
   
