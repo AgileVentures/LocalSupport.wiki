@@ -17,4 +17,7 @@ The current live version of the site (beta) is here
 
 ***
 [Previous (Remote Pair Programming Strategy)](Remote-Pair-Programming-Strategy) ::: [Next (Future Plans)](Future-Plans)
+
+***
+
 [Return to Top (Project Overview)](Project-Overview)
