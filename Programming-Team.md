@@ -17,3 +17,6 @@ In the face to face class at UC Berkeley students collaborate on projects with n
 In the Berkeley course the non-profit organizations were vetted by Dave, Armando and their staff for those where the organization had some technical need that might be met by Ruby on Rails, could spend time with the students and so forth. 
 
 Unfortunately these projects have not yet made it into the online EdX class, so the the online students banded together to run their own unofficial "[Agile Projects](https://sites.google.com/site/saasellsprojects)"
+
+* [Back (Local Support Open Source Project)](Local-Support)
+* [Next (Customer (Voluntary Action Harrow))](Customer)
