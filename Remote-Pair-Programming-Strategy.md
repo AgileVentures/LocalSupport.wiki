@@ -20,7 +20,7 @@
 
 * Although many of our team members have bandwidth limitations, so we do hope to explore these in future.  We try to use ping pong protocols in pairing sessions, however technical challenges and laziness often get in the way.  Where possible every pairing session is recorded and added to this playlist:
 
-* [http://www.youtube.com/playlist?list=PLjbL0BCR04Q1-x5p5L5V11Vm58VlTgPzw](http://www.youtube.com/playlist?list=PLjbL0BCR04Q1-x5p5L5V11Vm58VlTgPzw)
+   * [http://www.youtube.com/playlist?list=PLjbL0BCR04Q1-x5p5L5V11Vm58VlTgPzw](http://www.youtube.com/playlist?list=PLjbL0BCR04Q1-x5p5L5V11Vm58VlTgPzw)
 
 * Pair Programming hookup is achieved through the Skype chat rooms, occasionally Google Events, and a couple of pairing calendars we've been experimenting with:
 
