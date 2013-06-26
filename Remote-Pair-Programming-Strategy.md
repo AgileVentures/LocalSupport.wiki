@@ -1,6 +1,6 @@
 * The initial scaffold for the project was created in single programming sessions by Sam Joseph, that were all recorded and are available at the following link:
 
-* [https://sites.google.com/site/saasellsprojects/projects/local-support/bdd-project-in-rails-videos](https://sites.google.com/site/saasellsprojects/projects/local-support/bdd-project-in-rails-videos)
+   * [https://sites.google.com/site/saasellsprojects/projects/local-support/bdd-project-in-rails-videos](https://sites.google.com/site/saasellsprojects/projects/local-support/bdd-project-in-rails-videos)
 
 * Subsequently the majority of development was completed through remote pair programming using one of a number of tools:
 
