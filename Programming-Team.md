@@ -20,6 +20,4 @@ Unfortunately these projects have not yet made it into the online EdX class, so 
 
 
 ***
-
-* [Back (Local Support Open Source Project)](Local-Support)
-* [Next (Customer (Voluntary Action Harrow))](Customer)
+[Back (Local Support Open Source Project)](Local-Support) ::: [Next (Customer (Voluntary Action Harrow))](Customer)
