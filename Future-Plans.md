@@ -7,3 +7,8 @@ This project serves as a model for an online class project comprised of a divers
 Local Support itself could be deployed in other areas besides the London Borough of Harrow, and we would be very happy to work with other local areas to set up their own directories.
 
 Finally we look to continue to improve the online collaboration process by exploring new tools and developing mechanisms for highly distributed teams to co-ordinate with one another, in particular to schedule times for remote pair programming sessions.
+
+
+***
+
+[Previous (Heroku Deployed Sites)](Heroku-Deployed-Sites) ::: [Top (Future Plans)](Future-Plans)
