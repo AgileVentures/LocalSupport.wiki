@@ -21,3 +21,8 @@ Pair Programming hookup is achieved through the Skype chat rooms, occasionally G
 
 * [http://tansaku.github.com/PairProgrammingScheduler](http://tansaku.github.com/PairProgrammingScheduler)
 * [https://sites.google.com/site/saasellsprojects/pair-programming-calendar](https://sites.google.com/site/saasellsprojects/pair-programming-calendar)
+
+
+***
+
+[Previous (Project Management)](Project-Management) ::: [Next (Heroku Deployed Sites)](Heroku-Deployed-Sites)
