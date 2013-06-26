@@ -13,7 +13,7 @@ Pivotal tracker is used to co-ordinate tasks, and supports the agile approach of
 
 A Google Site was initially set up to replace the EdX wiki pages that were being used to coordinate the project.  The Google site offered the advantages of being able to embed videos, provide navigation, and be accessible to individuals without EdX logins.  The Google site suffers from a complicated login process for editing.
 
-The Google group provides mailing list functionality which some team members preferred, although the Skype text chat room seems to be the key channel for communication.  YouTube playlists are used to created an archive of recordings of all client meetings, team meetings and pair programming sessions.
+The Google group provides mailing list functionality which some team members preferred, although the Skype text chat room seems to be the key channel for communication.  Skype text chats have [some odd properties](https://support.skype.com/en/faq/FA10042/what-are-chat-commands-and-roles) :-) YouTube playlists are used to created an archive of recordings of all client meetings, team meetings and pair programming sessions.
 
 There is also a Google Community which is used to register events such as weekly meetings and of course GitHub stores all the project code (and this wiki), while Heroku is used to host the live RoR sites.
 
