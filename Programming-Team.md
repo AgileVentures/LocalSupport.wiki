@@ -2,9 +2,7 @@
 
   * [https://github.com/tansaku/LocalSupport/contributors](https://github.com/tansaku/LocalSupport/contributors)
 
-* Although various others have contributed in ways that haven't yet involved committing code to the code base.  
-
-* A larger community has forked the project:
+* Although various others have contributed in ways that haven't yet involved committing code to the code base.  A larger community has forked the project:
 
    * [https://github.com/tansaku/LocalSupport/network/members](https://github.com/tansaku/LocalSupport/network/members)
 
