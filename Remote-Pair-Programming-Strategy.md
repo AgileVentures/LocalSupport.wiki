@@ -4,14 +4,19 @@ The initial scaffold for the project was created in single programming sessions 
 
 Subsequently the majority of development was completed through remote pair programming using one of a number of tools:
 
-* Skype Screenshare
-* Screenhero (allows mouse pointer sharing, and typing in pairs computer)
-* Google Hangouts
+* [Skype Screenshare](http://skype.com)
+* [Screenhero](http://screenhero.com) (allows mouse pointer sharing, and typing in pairs computer)
+* [Google Hangouts](http://hangouts.google.com)
 
 Sometimes in combination to allow more than two people in a pairing session.  So far we have not yet experimented with terminal sharing solutions such as:
 
-* CoVIM
-* TMUX
+* [CoVIM](https://github.com/FredKSchott/CoVim)
+* [TMUX](https://github.com/livingsocial/ls-pair)
+
+and of course there are loads of fantastic remote pair programming resources at these two sites:
+
+* [Remote Pair Programming](http://remotepairprogramming.com/)
+* [Pair With Me](http://www.pairprogramwith.me/)
 
 Although many of our team members have bandwidth limitations, so we do hope to explore these in future.  We try to use ping pong protocols in pairing sessions, however technical challenges and laziness often get in the way.  Where possible every pairing session is recorded and added to this playlist:
 
