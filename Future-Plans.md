@@ -1,4 +1,4 @@
-* We have an (Pivotal Tracker) ice box full of features that the client would like implemented.  The beta release is now live and the customer has started to distribute to interested parties.  We are getting a mixture of positive feedback and feature requests.  
+* We have a Pivotal Tracker ice box full of features that the client would like implemented.  The beta release is now live and the customer has started to distribute to interested parties.  We are getting a mixture of positive feedback and feature requests.  
 
 * We plan to continue improving the site incrementally over the coming years in the hope that it will provide a service of some value to the local community.
 
