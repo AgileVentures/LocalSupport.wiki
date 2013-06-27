@@ -1,3 +1,5 @@
+## Install
+
 In order to work on LocalSupport, please fork and clone the project.
 
 1. fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
@@ -6,7 +8,12 @@ In order to work on LocalSupport, please fork and clone the project.
 1. run `bundle install` to get the gems
 1. run `rake db:migrate` to get the database set up
 
-and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  Also you should run the specs and cucumber features to make sure your installation is solid. For confidence, you shall prepare the test database first by running
+## Run locally
+and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  
+
+## Run tests
+
+Also you should run the specs and cucumber features to make sure your installation is solid. For confidence, you shall prepare the test database first by running
 `rake db:test:prepare`, then run tests using following commands:
 
     bundle exec rake spec
@@ -16,11 +23,17 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
 
     bundle exec rake autotest
 
+## Issues
+
+### Illformed requirement issue
+
 You will likely encounter this error:
 
     Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
 
-Resolution described here: [http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306](http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306)  Also mentioned here with alternate solution [https://github.com/seattlerb/zentest/issues/40](https://github.com/seattlerb/zentest/issues/40) NOTE: stable fix appears to involve: "upgrade rubygems, uninstall zentest and reinstall zentest."
+Resolution described here: [http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306](http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306)  Also mentioned here with alternate solution [https://github.com/seattlerb/zentest/issues/40](https://github.com/seattlerb/zentest/issues/40) NOTE: stable fix appears to involve: "upgrade rubygems, uninstall zentest and reinstall zentest." (If you don't want to edit the gemspec file, you will need rubygems version 1.8.24 or later.)
+
+### Invalid gemspec issue
 
 One issue that someone has encountered is as follows:
 
@@ -35,6 +48,8 @@ As is suggested by starfry's comment on stackoverflow [http://stackoverflow.com/
 As per the documentation for [rspec-rails](https://www.relishapp.com/rspec/rspec-rails/docs),
   > It needs to be in the :development group to expose generators and rake tasks without having to type RAILS_ENV=test.
 
+### Lack of JS runtime
+
 Another issue that has been encountered is the following:
 
 lack of JS runtime when running rake db:create' to the project 'LocalSupport'.
@@ -48,6 +63,8 @@ The following stackoverflow link contains the solution which is to add the execj
 The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise penguin", or later, run: 
 
     sudo apt-get install libqtwebkit-dev
+
+This command also works on Debian 7.
 
 If you have an older version of Ubuntu, you can install a new version from scratch, or upgrade with `sudo do-release-upgrade`.  If on Amazon EC2, see (this article)[http://gregrickaby.com/safely-update-an-ubuntu-ec2-instance-on-amazon-aws/]
 
