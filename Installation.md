@@ -60,7 +60,7 @@ The following stackoverflow link contains the solution which is to add the execj
 
 ### capybara-webkit gem
 
-The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise penguin", or later, run: 
+The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise pangolin", or later, run: 
 
     sudo apt-get install libqtwebkit-dev
 
