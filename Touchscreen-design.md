@@ -2,7 +2,7 @@ _up to [[Web design|]]_
 
 ## Search results list
 
-I ( @dcorking ) think that we need to tweak our search results display to work better on touchscreens and small or portrait mode screens.
+I ( [@dcorking](https://github.com/dcorking) ) think that we need to tweak our search results display to work better on touchscreens and small or portrait mode screens.
 
 ### Background reading 
 
