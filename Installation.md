@@ -8,6 +8,8 @@ In order to work on LocalSupport, please fork and clone the project.
 1. run `bundle install` to get the gems
 1. run `rake db:migrate` to get the database set up
 
+[Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
+
 ## Run locally
 and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  
 
