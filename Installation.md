@@ -98,7 +98,7 @@ needed
 
 as well as some things above, and also need some xvfb as well
 
-`sudo apt-get install Xvfb
-Xvfb :1 -screen 0 1280x768x24 &`
+`sudo apt-get install Xvfb`
+`Xvfb :1 -screen 0 1280x768x24 &`
 
 Apparently one can search packages.ubuntu.com to see which packages are missing
