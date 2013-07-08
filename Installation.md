@@ -87,3 +87,15 @@ What this basically does is that it recompiles the gem's C extensions. While run
 Run the command with sudo
 
      sudo bundle exec gem prisitine nokogiri
+
+## Sam's ubuntu install notes from EC2
+
+needed 
+
+`sudo apt-get install ruby-dev`
+`sudo apt-get install libpq-dev`
+`sudo apt-get install libicu-dev`
+
+as well as some things above, and also need some xvfb as well
+
+Apparently one can search packages.ubuntu.com to see which packages are missing
