@@ -98,7 +98,8 @@ needed
 
 as well as some things above, and also need some xvfb as well
 
-`sudo apt-get install Xvfb`
+`sudo apt-get install xvfb`
 `Xvfb :1 -screen 0 1280x768x24 &`
+`export DISPLAY=:1`
 
 Apparently one can search packages.ubuntu.com to see which packages are missing
