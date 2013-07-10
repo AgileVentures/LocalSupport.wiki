@@ -111,3 +111,4 @@ Also we needed [https://www.digitalocean.com/community/articles/how-to-install-r
 * [http://tarnbarford.net/journal/pair-programming](http://tarnbarford.net/journal/pair-programming)
 * [http://blog.dustinkirkland.com/2009/04/teaching-class-with-gnu-screen.html](http://blog.dustinkirkland.com/2009/04/teaching-class-with-gnu-screen.html)
 * [http://www.math.utah.edu/docs/info/screen_5.html](http://www.math.utah.edu/docs/info/screen_5.html)
+* [https://github.com/tansaku/remote_pair_chef](https://github.com/tansaku/remote_pair_chef)
