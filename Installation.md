@@ -105,3 +105,8 @@ as well as some things above, and also need some xvfb as well
 Apparently one can search packages.ubuntu.com to see which packages are missing
 
 Also we needed [https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm) to get rvm sorted
+
+## Pair Programming with screen/ec2 notes:
+
+* [http://blog.dustinkirkland.com/2009/04/teaching-class-with-gnu-screen.html](http://blog.dustinkirkland.com/2009/04/teaching-class-with-gnu-screen.html)
+* [http://www.math.utah.edu/docs/info/screen_5.html](http://www.math.utah.edu/docs/info/screen_5.html)
