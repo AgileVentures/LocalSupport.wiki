@@ -90,23 +90,20 @@ Run the command with sudo
 
 ## Sam's ubuntu install notes from EC2
 
-needed 
-
-`sudo apt-get install ruby-dev`
-`sudo apt-get install libpq-dev`
-`sudo apt-get install libicu-dev`
+    sudo apt-get install ruby-dev
+    sudo apt-get install libpq-dev
+    sudo apt-get install libicu-dev
 
 as well as some things above, and also need some xvfb as well
 
-`sudo apt-get install xvfb`
-`Xvfb :1 -screen 0 1280x768x24 &`
-`export DISPLAY=:1`
+    sudo apt-get install xvfb
+    Xvfb :1 -screen 0 1280x768x24 &
+    export DISPLAY=:1
 
 Apparently one can search packages.ubuntu.com to see which packages are missing
-
 to run cucumber tests successfully we used:
 
-`xvfb-run bundle exec rake cucumber`
+    xvfb-run bundle exec rake cucumber
 
 Also we needed [https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm) to get rvm sorted
 
