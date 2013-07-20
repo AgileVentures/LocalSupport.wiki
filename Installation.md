@@ -13,6 +13,8 @@ In order to work on LocalSupport, please fork and clone the project.
 ## Run locally
 and then in principle you can run rails server and see that app running locally - it won't have any data but you can add some through the web interface.  
 
+TODO add instructions for seeding the development database with organizations and users.
+
 ## Run tests
 
 Also you should run the specs and cucumber features to make sure your installation is solid. For confidence, you shall prepare the test database first by running
