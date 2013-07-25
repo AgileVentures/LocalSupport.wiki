@@ -16,5 +16,5 @@ Heroku will hopefully deal automatically with the deprecation warnings
 
 (http://stackoverflow.com/a/9042604)
 
-    * (https://devcenter.heroku.com/articles/rails4#upgrading-a-rails3-app)
+(https://devcenter.heroku.com/articles/rails4#upgrading-a-rails3-app)
 
