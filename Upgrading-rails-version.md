@@ -2,6 +2,8 @@
 
 ### Deprecation warnings while testing locally
 
+Travis logs these warnings (https://travis-ci.org/tansaku/LocalSupport/builds/9474191)
+
 rspec stub! is deprecated
 
 rspec mock is deprecated - use double
@@ -12,6 +14,9 @@ rspec mock is deprecated - use double
 
 ## From 3.2 to 4.0
 
+### Gmaps blank on first display
+
+(https://github.com/apneadiving/Google-Maps-for-Rails/issues/357)
 
 ### vendor/plugins
 
@@ -30,3 +35,11 @@ protected_attributes gem or strong parameters protection model?  (gem not suppor
 
 (http://weblog.rubyonrails.org/2012/3/21/strong-parameters/)
 (http://edgeapi.rubyonrails.org/classes/ActionController/StrongParameters.html)
+
+### TurboLinks
+
+(http://guides.rubyonrails.org/working_with_javascript_in_rails.html#turbolinks
+
+### HTTP verb constraint
+
+(http://guides.rubyonrails.org/routing.html#http-verb-constraints)
