@@ -3,6 +3,7 @@
 * [Installation notes](wiki/installation)
 
 * [Notes](wiki/Notes)
+    * [[Upgrading Rails version]]
 
 * [Web design](wiki/Web design)
     * [[Touchscreen design|]]
