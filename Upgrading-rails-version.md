@@ -9,7 +9,13 @@ We ran `bundle update` after upgrading Rails in the Gemfile, which upgraded vers
 
 We made small changes to the font-awesome code in [`app/assets/stylesheets/bootstrap_and_overrides.css.less`](https://github.com/dcorking/LocalSupport/blob/e23d99cb201d947490c22560065494f0802a4f83/app/assets/stylesheets/bootstrap_and_overrides.css.less) to suit the upgrade from version 2.2.6 to 2.2.7 of the twitter-bootstrap-rails gem.
 
+### Cucumber / Minitest crash
+
+Weird crash in minitest when running cucumber in Travis. See line 903 of [Build275](https://travis-ci.org/tansaku/LocalSupport/builds/9474191). Pull requests welcome.
+
 ### Deprecation warnings while testing
+
+Pull requests welcome to fix these.
 
 Travis logged these warnings in [Build 275](https://travis-ci.org/tansaku/LocalSupport/builds/9474191)
 ```
