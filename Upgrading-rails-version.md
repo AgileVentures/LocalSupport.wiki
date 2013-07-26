@@ -1,9 +1,14 @@
 ## From Rails 3.1 to 3.2
 
-Run `bundle install` after checking out a Rails 3.2 version of LocalSupport.
+You need to upgrade Ruby to version 1.9.3 to get the rake cucumber task to work. You need to do this anyway
+to match the ruby deployed by Heroku. [rvm](http://rvm.io) works, but you could also try [rbenv](https://github.com/sstephenson/rbenv) which is recommended by the Rails team.
+
+Check out a Rails 3.2 version of LocalSupport, then run `bundle install`.
 You may also need to run `bundle exec rake db:migrate` and `bundle exec rake db:categories` if your database isn't up to date.
 
 **Development branch** [dcorking:rails32](https://github.com/dcorking/LocalSupport/tree/rails32)
+
+[**Pull request 80**](https://github.com/tansaku/LocalSupport/pull/80) is ready to merge.
 
 We ran `bundle update` after upgrading Rails in the Gemfile, which upgraded versions in `Gemfile.lock`. Then we checked `Gemfile.lock` into git.
 
