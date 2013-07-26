@@ -16,7 +16,10 @@ We made small changes to the font-awesome code in [`app/assets/stylesheets/boots
 
 ### Cucumber / Minitest crash
 
-Weird crash in minitest when running cucumber in Travis. See line 903 of [Build275](https://travis-ci.org/tansaku/LocalSupport/builds/9474191). Pull requests welcome.
+Weird crash in minitest when running cucumber in Travis. See line 903 of [Build275](https://travis-ci.org/tansaku/LocalSupport/builds/9474191). We fixed it by upgrading the Ruby version in .travis.yml from 1.9.2 to 1.9.3. However see also these open cucumber-rails issues if this occurs again:
+
+* [`bundle exec rake` runs minitest with cucumber options and raises exception](https://github.com/cucumber/cucumber-rails/issues/252)
+* [`rake cucumber` fails on new rails 4 project with both rspec and cucumber](https://github.com/cucumber/cucumber-rails/issues/253)
 
 ### Deprecation warnings while testing
 
