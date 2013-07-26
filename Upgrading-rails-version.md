@@ -1,33 +1,54 @@
 ## From Rails 3.1 to 3.2
 
-### Deprecation warnings while testing locally
+Run `bundle install` after checking out a Rails 3.2 version of LocalSupport.
+You may also need to run `bundle exec rake db:migrate` and `bundle exec rake db:categories` if your database isn't up to date.
 
-Travis logs these warnings (https://travis-ci.org/tansaku/LocalSupport/builds/9474191)
+**Development branch** [dcorking:rails32](https://github.com/dcorking/LocalSupport/tree/rails32)
 
-rspec stub! is deprecated
+We ran `bundle update` after upgrading Rails in the Gemfile, which upgraded versions in `Gemfile.lock`. Then we checked `Gemfile.lock` into git.
 
-rspec mock is deprecated - use double
+We made small changes to the font-awesome code in [`app/assets/stylesheets/bootstrap_and_overrides.css.less`](https://github.com/dcorking/LocalSupport/blob/e23d99cb201d947490c22560065494f0802a4f83/app/assets/stylesheets/bootstrap_and_overrides.css.less) to suit the upgrade from version 2.2.6 to 2.2.7 of the twitter-bootstrap-rails gem.
 
-### Deprecation warnings while deploying to Heroku
+### Deprecation warnings while testing
 
-[https://gist.github.com/mtc2013/6079095](https://gist.github.com/mtc2013/6079095)
+Travis logged these warnings in [Build 275](https://travis-ci.org/tansaku/LocalSupport/builds/9474191)
+```
+DEPRECATION WARNING: Calling set_table_name is deprecated. Please 
+use `self.table_name = 'the_name'`    instead. (called from <class:CategoryOrganization> at 
+/home/travis/build/tansaku/LocalSupport/app/models/category_organization.rb:2)
+```
+[app/models/category_organization.rb](https://github.com/dcorking/LocalSupport/blob/e23d99cb201d947490c22560065494f0802a4f83/app/models/category_organization.rb)
+
+RSpec `stub!` is deprecated - use `stub`
+
+RSpec `mock` is deprecated - use `double`
+
+### vendor/plugins deprecation warnings while deploying to Heroku
+
+`vendor/plugins` is deprecated in Rails 3.2, and does not work in Rails 4.
+
+LocalSupport doesn't use vendor plugins but Heroku does, in Rails 3. 
+https://gist.github.com/mtc2013/6079095
+
+When we upgraded to Rails 4.0, Heroku dealt automatically with the deprecation warnings
+
+http://stackoverflow.com/a/9042604
+
+https://devcenter.heroku.com/articles/rails4#upgrading-a-rails3-app
 
 ## From 3.2 to 4.0
+
+Run `bundle install` after checking out a Rails 4.0 version of LocalSupport.
+
+You may also need to run `bundle exec rake db:migrate` and `bundle exec rake db:categories` if your database isn't up to date.
+
+**Development branch** [mtc2013:rails40](https://github.com/mtc2013/LocalSupport/tree/rails40)
+
+As we did when upgrading to 3.2, we ran `bundle update` after upgrading Rails in the Gemfile, which upgraded versions in `Gemfile.lock`. We then checked `Gemfile.lock` into git.
 
 ### Gmaps blank on first display
 
 (https://github.com/apneadiving/Google-Maps-for-Rails/issues/357)
-
-### vendor/plugins
-
-LocalSupport doesn't use vendor plugins but heroku does
-
-Heroku will hopefully deal automatically with the deprecation warnings
-
-(http://stackoverflow.com/a/9042604)
-
-(https://devcenter.heroku.com/articles/rails4#upgrading-a-rails3-app)
-
 
 ### Mass assignment protection
 
@@ -36,10 +57,20 @@ protected_attributes gem or strong parameters protection model?  (gem not suppor
 (http://weblog.rubyonrails.org/2012/3/21/strong-parameters/)
 (http://edgeapi.rubyonrails.org/classes/ActionController/StrongParameters.html)
 
-### TurboLinks
+### Gmaps4Rails and Google Maps
 
-(http://guides.rubyonrails.org/working_with_javascript_in_rails.html#turbolinks
+Sometimes, the Google Map does not render on first visit to the home page. Some errors show in the browser javascript console. How can we make this failure repeatable?
+
+> [7:58:54 PM] Michael: (https://github.com/apneadiving/Google-Maps-for-Rails/issues/357)
+> [7:59:38 PM] Michael: maybe theres a javascript error
+> [8:02:53 PM] Michael: Uncaught ReferenceError: Gmaps is not defined
+> [8:03:00 PM] Michael: Uncaught Error: Sprockets::FileNotFound: couldn't find file 'twitter/bootstrap'
+>   (in [/app/app/assets/javascripts/application.js](https://github.com/mtc2013/LocalSupport/blob/5006f58c16bd34b4f07e8d5863fcf528b0a3a833/app/assets/javascripts/application.js):9)
+
+#### Is it TurboLinks?
+Turbolinks is enabled by default in new apps, but is rumoured to cause some Javascript rendering problems on upgraded apps.
+http://guides.rubyonrails.org/working_with_javascript_in_rails.html#turbolinks
 
 ### HTTP verb constraint
 
-(http://guides.rubyonrails.org/routing.html#http-verb-constraints)
+http://guides.rubyonrails.org/routing.html#http-verb-constraints
