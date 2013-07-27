@@ -8,10 +8,10 @@ In order to work on LocalSupport, please fork and clone the project.
 1. run `bundle install` to get the gems
 1. run the following to get the database set up and import seed data
 ```ruby
-rake db:migrate
-rake db:categories
-rake db:seed
-rake db:cat_org_import
+bundle exec rake db:migrate
+bundle exec rake db:categories
+bundle exec rake db:seed
+bundle exec rake db:cat_org_import
 ```
 
 [Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
