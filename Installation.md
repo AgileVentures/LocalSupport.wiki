@@ -1,3 +1,8 @@
+1. [Install](Installation#install)
+2. [Run locally](Installation#run-locally)
+3. [Run tests](Installation#run-tests)
+4. [Issues](Installation#issues)
+
 ## Install
 
 In order to work on LocalSupport, please fork and clone the project.
