@@ -94,3 +94,5 @@ We haven't seen it in LocalSupport yet, but according to several threads elsewhe
     * cross-linked to these open cucumber-rails issues:
         * #252 [`bundle exec rake` runs minitest with cucumber options and raises exception](https://github.com/cucumber/cucumber-rails/issues/252)
         * #253 [`rake cucumber` fails on new rails 4 project with both rspec and cucumber](https://github.com/cucumber/cucumber-rails/issues/253)
+    * and this open cucumber/multi-test pull request
+        * #2 [Disables Minitest when someone tries to explicitly enable autorun](https://github.com/cucumber/multi_test/pull/2)
