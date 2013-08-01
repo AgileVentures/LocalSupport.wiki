@@ -3,7 +3,7 @@
 You need to upgrade Ruby to version 1.9.3 to get the rake cucumber task to work. You need to do this anyway
 to match the ruby deployed by Heroku. [rvm](http://rvm.io) works, but you could also try [rbenv](https://github.com/sstephenson/rbenv) which is recommended by the Rails team.
 
-Rails 3.2 is now merged into tansaku/master . `git pull upstream master` then run `bundle install`.
+Rails 3.2 is now merged into tansaku/master . To upgrade your copy, `git pull upstream master` then run `bundle install`.
 You may also need to run `bundle exec rake db:migrate` and `bundle exec rake db:categories` if your database isn't up to date.  See also [[Installation]] for the latest seeding commands.
 
 ### What we changed
@@ -12,7 +12,7 @@ We ran `bundle update` after upgrading Rails in the Gemfile, which upgraded vers
 
 ### Deprecation warnings while testing
 
-Pull requests welcome to fix these.
+Sam fixed these warnings in upstream/master, in [commit ab993f](https://github.com/tansaku/LocalSupport/commit/ab993f9e5e10f47637676ef38738ebb964f7a5ad)
 
 Travis logged these warnings in [Build 275](https://travis-ci.org/tansaku/LocalSupport/builds/9474191)
 ```
