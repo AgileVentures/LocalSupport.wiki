@@ -68,12 +68,13 @@ Sometimes, the Google Map does not render on first visit to the home page. Some 
 > [8:03:00 PM] Michael: Uncaught Error: Sprockets::FileNotFound: couldn't find file 'twitter/bootstrap'
 >   (in [/app/app/assets/javascripts/application.js](https://github.com/mtc2013/LocalSupport/blob/5006f58c16bd34b4f07e8d5863fcf528b0a3a833/app/assets/javascripts/application.js):9)
 
-For now, we are treating this as a blocker.
+There is some progress on Issue 357 above, including these links to possible workarounds:
+* http://stackoverflow.com/questions/13807686/gmaps4rails-and-turbolinks-not-loading-without-full-page-refresh/13825286#13825286
+* https://github.com/apneadiving/Google-Maps-for-Rails/pull/328
 
-#### Is it TurboLinks?
-Turbolinks is enabled by default in new apps, but is rumoured to cause some Javascript rendering problems on upgraded apps.
+Until we make time to test the workarounds, or see a fix, we are treating this as a blocker.
 
-* http://guides.rubyonrails.org/working_with_javascript_in_rails.html#turbolinks
+(Read background info on Turbolinks in [a Rails Guide](http://guides.rubyonrails.org/working_with_javascript_in_rails.html#turbolinks).)
 
 ### HTTP verb constraint
 
