@@ -32,12 +32,12 @@ The "don't show" link hides the banner
 
 British phone company [BT](http://home.bt.com/) uses proprietary code to show a slider, which a user moves to choose necessary, functional and targeting cookies. The user needs to scroll below the fold to find the link to the cookie setting slider.
 
-##FAQ
+## FAQ
 
-Q: do the EU regulations require that people give explicit consent and if they don't, that we have to disable cookies?
+Q: Do the EU regulations require that people give explicit consent and if they don't, that we have to disable cookies?
 
-Q: I think yes
+A: Yes, but there are exemptions for some functional and first party cookies.
 
-Q: do we have to list each cookie's name and what it does? 
+Q: Do we have to list each cookie's name and what it does? 
 
-A: I think no
+A: We think no
