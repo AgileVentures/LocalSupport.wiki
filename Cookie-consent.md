@@ -1,5 +1,5 @@
-1. [Consent options](#consent-options)
-2. [FAQ](#faq)
+1. [Consent options](cookie-consent#consent-options)
+2. [FAQ](cookie-consent#faq)
 
 [European Union regulations](http://www.ico.org.uk/for_organisations/privacy_and_electronic_communications/the_guide/cookies) require website users to give informed consent to some data our app stores on their machine. This includes, for example, cookies, and HTML 5 local storage. Rails and Google Maps are big calorific jars of delicious cookies.
 
