@@ -5,17 +5,25 @@ In UK websites, consent is often requested by pop-up banners, or by small print 
 We need to catalogue a few realistic options, discuss them among our team, and agree one with the client.
 
 ## Consent options 
-(please add your suggestions, review and edit those posted here)
+(please add your suggestions; review and edit those posted here)
 
 ### Do nothing
 
 Are our users sufficiently well informed to look for our cookie policy, and delete or disable unwanted cookies in their browser? Do our cookies meet the conditions to be exempt from the consent requirement?
 
-### Simple
+### Simple banner
 
-London's [Open Data Institute](http://theodi.org/cookie-policy) has a simple banner with "This website uses cookies to provide you with the best experience. Continue Read more"  The continue button hides the banner.
+#### ODI
+London's [Open Data Institute](http://theodi.org/cookie-policy) has a simple banner at the top of the page with "This website uses cookies to provide you with the best experience. Continue Read more"  The continue button hides the banner.
 
 The ODI code is probably open source, though I haven't seen it yet.
+
+#### ICO
+The British [Information Commissioner](http://www.ico.org.uk/for_organisations/privacy_and_electronic_communications/the_guide/cookies) has a non-scrolling banner that overlays the bottom of the viewport.
+> "We have placed cookies on your computer to help make this website better. You can [change your cookie settings](http://www.ico.org.uk/Global/cookies) at any time. Otherwise, we'll assume you're OK to continue."
+> "Don't show this message again"
+
+The "don't show" link hides the banner
 
 ### Complex
 
