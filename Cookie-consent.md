@@ -1,4 +1,4 @@
-[European Union regulations](http://www.ico.org.uk/for_organisations/privacy_and_electronic_communications/the_guide/cookies) require website users to give informed consent to some data our app stores on their machine. This includes, for example, cookies, and HTML 5 local storage. Rails and Google Maps are big calorific jar of delicious cookies.
+[European Union regulations](http://www.ico.org.uk/for_organisations/privacy_and_electronic_communications/the_guide/cookies) require website users to give informed consent to some data our app stores on their machine. This includes, for example, cookies, and HTML 5 local storage. Rails and Google Maps are big calorific jars of delicious cookies.
 
 In UK websites, consent is often requested by pop-up banners, or by small print on the website.
 
