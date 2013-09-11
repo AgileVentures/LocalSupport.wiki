@@ -1,3 +1,6 @@
+1. [Consent options](#consent-options)
+2. [FAQ](#faq)
+
 [European Union regulations](http://www.ico.org.uk/for_organisations/privacy_and_electronic_communications/the_guide/cookies) require website users to give informed consent to some data our app stores on their machine. This includes, for example, cookies, and HTML 5 local storage. Rails and Google Maps are big calorific jars of delicious cookies.
 
 In UK websites, consent is often requested by pop-up banners, or by small print on the website.
@@ -28,3 +31,13 @@ The "don't show" link hides the banner
 ### Complex
 
 British phone company [BT](http://home.bt.com/) uses proprietary code to show a slider, which a user moves to choose necessary, functional and targeting cookies. The user needs to scroll below the fold to find the link to the cookie setting slider.
+
+##FAQ
+
+Q: do the EU regulations require that people give explicit consent and if they don't, that we have to disable cookies?
+
+Q: I think yes
+
+Q: do we have to list each cookie's name and what it does? 
+
+A: I think no
