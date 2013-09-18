@@ -25,9 +25,9 @@ If you hit problems, review issues below, and ask us on Skype.
 [Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
 
 ## Run locally
-and then in principle you can run rails server and see that app running locally - it won't have any users but you can add some through the web interface.  
+and then in principle you can run rails server and see that app running locally.
 
-TODO add instructions for seeding the development database with users.
+The db/seeds.rb task that you ran added some organizations and a test user that you can experiment with. Read that file for more information.
 
 ## Run tests
 
