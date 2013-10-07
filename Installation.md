@@ -21,6 +21,7 @@ bundle exec rake db:migrate
 bundle exec rake db:categories
 bundle exec rake db:seed
 bundle exec rake db:cat_org_import
+bundle exec rake db:pages
 ```
 
 If you hit problems, review issues below, and ask us on Skype.
