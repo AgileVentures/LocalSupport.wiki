@@ -13,7 +13,7 @@ In order to work on LocalSupport, please fork and clone the project.
 1. `cd LocalSupport`
 1. install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
 1. sudo apt-get install libpq-dev
-1. gem install pg
+1. `git checkout develop`
 1. run `bundle install` to get the gems
 1. run the following to get the database set up and import seed data
 ```ruby
