@@ -9,6 +9,7 @@ We need to catalogue a few realistic options, discuss them among our team, and a
 
 ## Consent options 
 _Follow the links to examples of cookie consent in action_
+
 (please add your suggestions; review and edit those posted here)
 
 ### Do nothing
