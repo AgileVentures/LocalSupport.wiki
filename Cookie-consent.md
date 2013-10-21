@@ -28,6 +28,11 @@ The British [Information Commissioner](http://www.ico.org.uk/for_organisations/p
 
 The "don't show" link hides the banner
 
+### Modal dialog
+
+In [this prototype](http://localsupport-northumbria.herokuapp.com/) we have linked a Javascript modal dialog to the 'rack-consent' gem, so that every user has to accept cookies. We can be sure we comply with the law
+since a user always has to accept or reject to see the page.
+
 ### Complex
 
 British phone company [BT](http://home.bt.com/) uses proprietary code to show a slider, which a user moves to choose necessary, functional and targeting cookies. The user needs to scroll below the fold to find the link to the cookie setting slider.
