@@ -30,7 +30,7 @@ The "don't show" link hides the banner
 
 ### Modal dialog
 
-In [this prototype](http://localsupport-northumbria.herokuapp.com/) we have linked a Javascript modal dialog to the 'rack-consent' gem, so that every user has to accept cookies. We can be sure we comply with the law
+In [this prototype](http://localsupport-northumbria.herokuapp.com/) we have linked a Javascript modal dialog to the ['rack-policy' gem](https://github.com/peter-murach/rack-policy), so that every user has to accept cookies. We can be sure we comply with the law
 since a user always has to accept or reject to see the page.
 
 ### Complex
