@@ -8,6 +8,7 @@ In UK websites, consent is often requested by pop-up banners, or by small print 
 We need to catalogue a few realistic options, discuss them among our team, and agree one with the client.
 
 ## Consent options 
+_Follow the links to examples of cookie consent in action_
 (please add your suggestions; review and edit those posted here)
 
 ### Do nothing
