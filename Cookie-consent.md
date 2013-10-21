@@ -49,4 +49,4 @@ A: We think no
 
 Q: Do the exemptions apply to us?
 
-A: Our cookies are probably exempt: they are generally session cookies, and only for logged in users. We could add a persistent cookie to track cookie consent! However, our site also sets third party persistent cookies from New Relic (analytics) and Google (maps): we still need informed consent for those.
+A: LocalSupport cookies are probably exempt: they are generally session cookies, and only for logged in users. (We will probably add a persistent cookie to track cookie consent!) However, our site also sets third party persistent cookies from New Relic (analytics) and Google (maps): we still need informed consent for those.
