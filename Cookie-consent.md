@@ -34,8 +34,8 @@ The "don't show" link hides the banner
 
 In [this prototype](http://localsupport-northumbria.herokuapp.com/) we have linked a Javascript modal dialog to the ['rack-policy' gem](https://github.com/peter-murach/rack-policy), so that every user has to accept cookies. We can be sure we comply with the law since a user always has to accept or reject to see the page.
 
-### Alert in header
-Another, perhaps a little less intrusive, way to present the user with the choice to accept or reject cookies is by [displaying an alert](http://lscookiealert.herokuapp.com/). In this demonstration we have placed the alert in the header section of the page. This can easily be moved down to the footer for a lesser effect.
+### Alert in header/footer
+Another, perhaps a little less intrusive, way to present the user with the choice to accept or reject cookies is by [displaying an alert](http://lscookiealert.herokuapp.com/). In this demonstration we have placed the alert in the header section of the page. This can easily be [moved down](http://lscookiealert2.herokuapp.com/) to the footer for a lesser effect.
 
 ### Complex
 
