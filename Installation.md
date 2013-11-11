@@ -77,8 +77,6 @@ local   all             postgres                                peer map=basic
 This will use a map called basic that you will set up next (you can change the name of the map as long as you change it in the next step as well).
 
 Now you want to edit the file pg_ident.conf (same directory as the previous file) to include the following line:
-
-\# MAPNAME       SYSTEM-USERNAME         PG-USERNAME
   basic         saasbook                postgres
 
 This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgre.
