@@ -81,6 +81,10 @@ Now you want to edit the file pg_ident.conf (same directory as the previous file
 
 This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgre.
 
+You now need to restart the postgre service so that it takes to the new configuration.  In the terminal run this command:
+
+sudo /etc/init.d/postgresql restart
+
 Now you should be able to locally authenticate with postgres and no password.
 
 ### Illformed requirement issue
