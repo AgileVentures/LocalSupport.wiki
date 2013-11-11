@@ -54,6 +54,37 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
 
 ## Issues
 
+####Peer authentication fails for user postgres
+
+On Ubuntu, you will likely encounter an error with the following message:
+
+authentication failed for user “postgres”
+
+The underlying problem is that postgres is set up to authenticate postgresql usernames based on the Linux usernames.  But your Linux user is not likely called "postgres" like the yml configuration is setup to login as on LS.  
+
+If you search around, you will likely find links telling you to change authentication methods and use a password.  But you can actually stick with peer authentication and the little bit of added security of only having local connections by doing the following:
+
+You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under etc/postgresql/9.1/main/pg_hba.conf (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
+
+local   all             postgres                             peer
+
+
+You want to edit it to be :
+
+local   all             postgres                                peer map=basic
+
+
+This will use a map called basic that you will set up next (you can change the name of the map as long as you change it in the next step as well).
+
+Now you want to edit the file pg_ident.conf (same directory as the previous file) to include the following line:
+
+# MAPNAME       SYSTEM-USERNAME         PG-USERNAME
+  basic         saasbook                postgres
+
+This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgre.
+
+Now you should be able to locally authenticate with postgres and no password.
+
 ### Illformed requirement issue
 
 You will likely encounter this error:
