@@ -54,11 +54,20 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
 
 ## Issues
 
+####OSX Postgres
+
+We recommend installing: [http://postgresapp.com/](http://postgresapp.com/)
+
+1. First error is usually "role 'postgres' does not exist (PG::ConnectionBad)"
+
+2. Resolve this by creating user - createuser -s -r postgres from command line if in path
+or in psql CREATE USER postgres CREATEDB
+
 ####Peer authentication fails for user postgres
 
 On Ubuntu, you will likely encounter an error with the following message:
 
-authentication failed for user “postgres”
+``authentication failed for user “postgres”
 
 The underlying problem is that postgres is set up to authenticate postgresql usernames based on the Linux usernames.  But your Linux user is not likely called "postgres" like the yml configuration is setup to login as on LS.  
 
@@ -66,24 +75,24 @@ If you search around, you will likely find links telling you to change authentic
 
 You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under etc/postgresql/9.1/main/pg_hba.conf (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
 
-local   all             postgres                             peer
+``local   all             postgres                             peer
 
 
 You want to edit it to be :
 
-local   all             postgres                                peer map=basic
+``local   all             postgres                                peer map=basic
 
 
 This will use a map called basic that you will set up next (you can change the name of the map as long as you change it in the next step as well).
 
 Now you want to edit the file pg_ident.conf (same directory as the previous file) to include the following line:
-  basic         saasbook                postgres
+``  basic         saasbook                postgres
 
 This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgre.
 
 You now need to restart the postgre service so that it takes to the new configuration.  In the terminal run this command:
 
-sudo /etc/init.d/postgresql restart
+``sudo /etc/init.d/postgresql restart
 
 Now you should be able to locally authenticate with postgres and no password.
 
