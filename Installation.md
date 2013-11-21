@@ -67,7 +67,7 @@ or in psql CREATE USER postgres CREATEDB
 
 On Ubuntu, you will likely encounter an error with the following message:
 
-``authentication failed for user “postgres”
+`authentication failed for user "postgres"`
 
 The underlying problem is that postgres is set up to authenticate postgresql usernames based on the Linux usernames.  But your Linux user is not likely called "postgres" like the yml configuration is setup to login as on LS.  
 
@@ -75,24 +75,24 @@ If you search around, you will likely find links telling you to change authentic
 
 You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under etc/postgresql/9.1/main/pg_hba.conf (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
 
-``local   all             postgres                             peer
+`local   all             postgres                             peer`
 
 
 You want to edit it to be :
 
-``local   all             postgres                                peer map=basic
+`local   all             postgres                                peer map=basic`
 
 
 This will use a map called basic that you will set up next (you can change the name of the map as long as you change it in the next step as well).
 
 Now you want to edit the file pg_ident.conf (same directory as the previous file) to include the following line:
-``  basic         saasbook                postgres
+`basic         saasbook                postgres`
 
 This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgre.
 
 You now need to restart the postgre service so that it takes to the new configuration.  In the terminal run this command:
 
-``sudo /etc/init.d/postgresql restart
+`sudo /etc/init.d/postgresql restart`
 
 Now you should be able to locally authenticate with postgres and no password.
 
@@ -100,13 +100,13 @@ Now you should be able to locally authenticate with postgres and no password.
 
 You will likely encounter this error:
 
-    Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
+    `Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]`
 
 Resolution described here: [http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306](http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306)  Also mentioned here with alternate solution [https://github.com/seattlerb/zentest/issues/40](https://github.com/seattlerb/zentest/issues/40) NOTE: stable fix appears to involve: "upgrade rubygems, uninstall zentest and reinstall zentest." (If you don't want to edit the gemspec file, you will need rubygems version 1.8.24 or later.) 
 
 If you use rvm, then the command to upgrade rubygems is
 
-    rvm rubygems current
+   `rvm rubygems current`
 
 ### Invalid gemspec issue
 
@@ -137,7 +137,7 @@ The following stackoverflow link contains the solution which is to add the execj
 
 The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise pangolin", or later, run: 
 
-    sudo apt-get install libqtwebkit-dev
+    `sudo apt-get install libqtwebkit-dev`
 
 This command also works on Debian 7.
 
@@ -154,31 +154,31 @@ After that try running `bundle install` again.
 You will likely encounter this warning while running the specs and features.
 To solve this you need to run 
 
-     bundle exec gem pristine nokogiri
+     `bundle exec gem pristine nokogiri`
 
 What this basically does is that it recompiles the gem's C extensions. While running this, if you face the error
      ... you dont have write permissions ...
 
 Run the command with sudo
 
-     sudo bundle exec gem pristine nokogiri
+    `sudo bundle exec gem pristine nokogiri`
 
 ## Sam's ubuntu install notes from EC2
 
-    sudo apt-get install ruby-dev
-    sudo apt-get install libpq-dev
-    sudo apt-get install libicu-dev
+    `sudo apt-get install ruby-dev`
+    `sudo apt-get install libpq-dev`
+    `sudo apt-get install libicu-dev`
 
 as well as some things above, and also need some xvfb as well
 
-    sudo apt-get install xvfb
-    Xvfb :1 -screen 0 1280x768x24 &
-    export DISPLAY=:1
+    `sudo apt-get install xvfb`
+    `Xvfb :1 -screen 0 1280x768x24 &`
+    `export DISPLAY=:1`
 
 Apparently one can search packages.ubuntu.com to see which packages are missing
 to run cucumber tests successfully we used:
 
-    bundle exec rake cucumber
+    `bundle exec rake cucumber`
 
 Also we needed [https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm) to get rvm sorted
 
