@@ -63,6 +63,16 @@ We recommend installing: [http://postgresapp.com/](http://postgresapp.com/)
 2. Resolve this by creating user - createuser -s -r postgres from command line if in path
 or in psql CREATE USER postgres CREATEDB
 
+Another error occurs on OSX without "host: localhost" in the database.yml
+`could not connect to server: No such file or directory
+ Is the server running locally and accepting
+ connections on Unix domain socket "/var/pgsql_socket/.s.PGSQL.5432"?`
+
+if psql doesn't run from the command line try: add export PATH="/usr/local/bin:$PATH" to your .bash_profile
+to make sure you are talking to the postgres.app that's installed rather than the non-running postgresql that comes with OSX
+
+OSX no longer needs host: localhost in database.yml if you export PG_HOST=localhost in .bash_profile
+
 ####Peer authentication fails for user postgres
 
 On Ubuntu, you will likely encounter an error with the following message:
