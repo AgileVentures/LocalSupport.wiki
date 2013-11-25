@@ -32,7 +32,7 @@ The "don't show" link hides the banner
 
 ### Modal dialog
 ![Modal display](https://raw.github.com/tochman/LocalSupport/master/doc/img/LSModal.png)
-In [this prototype](http://localsupport-northumbria.herokuapp.com/) we have linked a Javascript modal dialog to the ['rack-policy' gem](https://github.com/peter-murach/rack-policy), so that every user has to accept cookies. We can be sure we comply with the law since a user always has to accept or reject to see the page.
+In [this prototype](https://github.com/dcorking/LocalSupport/commit/261c60283eb94c4c151faa3da472ee3809db4d26) we have linked a Javascript modal dialog to the ['rack-policy' gem](https://github.com/peter-murach/rack-policy), so that every user has to accept cookies. We can be sure we comply with the law since a user always has to accept or reject to see the page.
 
 ### Alert in header/footer
 Another, perhaps a little less intrusive, way to present the user with the choice to accept or reject cookies is by [displaying an alert](http://lscookiealert.herokuapp.com/). 
