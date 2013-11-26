@@ -20,6 +20,7 @@ sudo apt-get install libpq-dev
 ```
 sudo apt-get install xvfb
 ```
+For Debian 7 users, please follow these instructions to launch Xvfb as daemon : (https://github.com/tansaku/LocalSupport/wiki/Xvfb-on-Debian-7)
 1. `git checkout develop`
 1. run `bundle install` to get the gems
 1. run the following to get the database set up and import seed data
