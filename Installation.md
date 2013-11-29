@@ -65,8 +65,7 @@ We recommend installing: [http://postgresapp.com/](http://postgresapp.com/)
 
 1. First error is usually "role 'postgres' does not exist (PG::ConnectionBad)"
 
-2. Resolve this by creating user - createuser -s -r postgres from command line if in path
-or in psql CREATE USER postgres CREATEDB
+2. Resolve this by running "CREATE USER postgres CREATEDB;" from the psql prompt (click the elephant icon and select "open psql" OR createuser -s -r postgres from command line if you have psql in your path
 
 Another error occurs on OSX without "host: localhost" in the database.yml
 `could not connect to server: No such file or directory
