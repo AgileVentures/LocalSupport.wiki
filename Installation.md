@@ -12,16 +12,7 @@ In order to work on LocalSupport, please fork and clone the project.
 1. clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
 1. install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
-1. Install postgresql
-
-Linux
-```
-sudo apt-get install libpq-dev
-```
-OSX
-
-install: [http://postgresapp.com/](http://postgresapp.com/)
-
+1. Install postgreSQL - see [PostgreSQL install instructions below](Installation#PostgreSQL-Install)
 1. Install X virtual frame buffer
 ```
 sudo apt-get install xvfb
@@ -61,8 +52,15 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
 
 ## Issues
 
-####OSX Postgres
+####PostgreSQL Install
 
+Linux
+```
+sudo apt-get install libpq-dev
+```
+OSX
+
+install: [http://postgresapp.com/](http://postgresapp.com/)
 We recommend installing: [http://postgresapp.com/](http://postgresapp.com/)
 
 1. First error is usually "role 'postgres' does not exist (PG::ConnectionBad)"
