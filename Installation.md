@@ -8,19 +8,19 @@
 In order to work on LocalSupport, please fork and clone the project.
 
 1. Install Ruby 1.9.3-p448 (we haven't migrated to Ruby 2 yet)
-1. fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
-1. clone the new forked repo onto your dev machine
+1. Fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
+1. Clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
-1. install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
-1. Install postgreSQL - see [PostgreSQL install instructions below](Installation#PostgreSQL-Install)
+1. Install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
+1. Install postgreSQL - see [PostgreSQL install instructions below](Installation#capybara-webkit-gem)
 1. Install X virtual frame buffer
 ```
 sudo apt-get install xvfb
 ```
 For Debian 7 users, please follow these instructions to launch Xvfb as daemon : (https://github.com/tansaku/LocalSupport/wiki/Xvfb-on-Debian-7)
 1. `git checkout develop`
-1. run `bundle install` to get the gems
-1. run the following to get the database set up and import seed data
+1. Run `bundle install` to get the gems
+1. Run the following to get the database set up and import seed data
 ```ruby
 bundle exec rake db:migrate
 bundle exec rake db:categories
