@@ -23,6 +23,7 @@ For Debian 7 users, please follow these instructions to launch Xvfb as daemon : 
 1. Run `bundle install` to get the gems
 1. Run the following to get the database set up and import seed data
 ```ruby
+bundle exec rake db:create
 bundle exec rake db:migrate
 bundle exec rake db:categories
 bundle exec rake db:seed
@@ -77,6 +78,18 @@ if psql doesn't run from the command line try: add export PATH="/usr/local/bin:$
 to make sure you are talking to the postgres.app that's installed rather than the non-running postgresql that comes with OSX
 
 OSX no longer needs host: localhost in database.yml if you export PG_HOST=localhost in .bash_profile
+
+####Could not connect to server: No such file or directory
+```
+could not connect to server: No such file or directory
+	Is the server running locally and accepting
+	connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
+```
+
+If you receive this error run
+```
+sudo apt-get install postgresql
+```
 
 ####Peer authentication fails for user postgres
 
