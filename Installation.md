@@ -100,7 +100,7 @@ The underlying problem is that postgres is set up to authenticate postgresql use
 
 If you search around, you will likely find links telling you to change authentication methods and use a password.  But you can actually stick with peer authentication and the little bit of added security of only having local connections by doing the following:
 
-You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under etc/postgresql/9.1/main/pg_hba.conf (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
+You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under `/etc/postgresql/9.1/main/pg_hba.conf` (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
 
 `local   all             postgres                             peer`
 
