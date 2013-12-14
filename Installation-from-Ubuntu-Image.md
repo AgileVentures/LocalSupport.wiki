@@ -1,8 +1,8 @@
 1. [Install](Installation from Ubuntu Image#install)
  - [Prepare the VM](Installation from Ubuntu Image#prepare-the-vm)
  - [Setup the LocalSupport development environment](Installation from Ubuntu Image#setup-the-localsupport-development-environment)
-2. [Run locally](Installation from Ubuntu Image#run-locally)
-3. [Run tests](Installation from Ubuntu Image#run-tests)
+1. [Run locally](Installation from Ubuntu Image#run-locally)
+1. [Run tests](Installation from Ubuntu Image#run-tests)
 
 ## Install
 
@@ -46,6 +46,7 @@ The following procedure can be used to install the LocalSupport development envi
 wget -qO- https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh | bash
 ```
  Get another coffee... Note: This process takes several minutes (approx. 10-45 minutes) and requires that you provide the password multiple times.
+1. Close all terminal windows and open a new terminal session.
 1. Fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
 1. Clone your new forked repo onto your VM.  Run the following from a terminal window:
 ```
