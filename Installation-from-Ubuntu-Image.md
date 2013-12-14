@@ -1,6 +1,6 @@
 1. [Install](Installation from Ubuntu Image#install)
- - [Prepare the VM](Installation from Ubuntu Image#Prepare the VM)
- - [Setup the LocalSupport development environment](Installation from Ubuntu Image#Setup the LocalSupport development environment)
+ - [Prepare the VM](Installation from Ubuntu Image#Prepare-the-VM)
+ - [Setup the LocalSupport development environment](Installation from Ubuntu Image#Setup-the-LocalSupport-development-environment)
 2. [Run locally](Installation from Ubuntu Image#run-locally)
 3. [Run tests](Installation from Ubuntu Image#run-tests)
 
