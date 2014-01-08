@@ -194,14 +194,14 @@ After that try running `bundle install` again.
 You will likely encounter this warning while running the specs and features.
 To solve this you need to run 
 
-     `bundle exec gem pristine nokogiri`
+     bundle exec gem pristine nokogiri
 
 What this basically does is that it recompiles the gem's C extensions. While running this, if you face the error
      ... you dont have write permissions ...
 
 Run the command with sudo
 
-    `sudo bundle exec gem pristine nokogiri`
+    sudo bundle exec gem pristine nokogiri
 
 ## Sam's ubuntu install notes from EC2
 
