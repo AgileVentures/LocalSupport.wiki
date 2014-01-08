@@ -140,13 +140,13 @@ Now you should be able to locally authenticate with postgres and no password.
 
 You will likely encounter this error:
 
-    `Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]`
+     Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
 
 Resolution described here: [http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306](http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306)  Also mentioned here with alternate solution [https://github.com/seattlerb/zentest/issues/40](https://github.com/seattlerb/zentest/issues/40) NOTE: stable fix appears to involve: "upgrade rubygems, uninstall zentest and reinstall zentest." (If you don't want to edit the gemspec file, you will need rubygems version 1.8.24 or later.) 
 
 If you use rvm, then the command to upgrade rubygems is
 
-   `rvm rubygems current`
+    rvm rubygems current
 
 ### Invalid gemspec issue
 
@@ -177,7 +177,7 @@ The following stackoverflow link contains the solution which is to add the execj
 
 The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise pangolin", or later, run: 
 
-    `sudo apt-get install libqtwebkit-dev`
+     sudo apt-get install libqtwebkit-dev
 
 This command also works on Debian 7.
 
@@ -205,20 +205,20 @@ Run the command with sudo
 
 ## Sam's ubuntu install notes from EC2
 
-    `sudo apt-get install ruby-dev`
-    `sudo apt-get install libpq-dev`
-    `sudo apt-get install libicu-dev`
+     sudo apt-get install ruby-dev
+     sudo apt-get install libpq-dev
+     sudo apt-get install libicu-dev
 
 as well as some things above, and also need some xvfb as well
 
-    `sudo apt-get install xvfb`
-    `Xvfb :1 -screen 0 1280x768x24 &`
-    `export DISPLAY=:1`
+     sudo apt-get install xvfb
+     Xvfb :1 -screen 0 1280x768x24 &
+     export DISPLAY=:1
 
 Apparently one can search packages.ubuntu.com to see which packages are missing
 to run cucumber tests successfully we used:
 
-    `bundle exec rake cucumber`
+     bundle exec rake cucumber
 
 Also we needed [https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm) to get rvm sorted
 
