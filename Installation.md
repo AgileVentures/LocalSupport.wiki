@@ -136,6 +136,22 @@ You now need to restart the postgre service so that it takes to the new configur
 
 Now you should be able to locally authenticate with postgres and no password.
 
+Alternatively, if you are not too concerned with security, you can just change the authentication type to trust:
+
+```
+# Database administrative login by Unix domain socket
+local   all   postgres      trust
+
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+# "local" is for Unix domain socket connections only
+local   all             all                                     trust
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            trust
+# IPv6 local connections:
+host    all             all             ::1/128                 md5
+```
+this will allow any local connection to the database to be established without a password.
+
 ### Illformed requirement issue
 
 You will likely encounter this error:
