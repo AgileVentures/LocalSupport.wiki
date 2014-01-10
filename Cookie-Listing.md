@@ -5,8 +5,7 @@ These cookies are used by Google to store user preferences and information when 
 \_LocalSupport\_session
 ----
 
-Rails session cookie
-----
+Rails session cookie - allows you to login to the site
 
 \_ga
 ----
