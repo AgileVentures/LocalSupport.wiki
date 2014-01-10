@@ -20,7 +20,3 @@ For more information visit:
 ------
 * The Information Commissioner’s Office (http://www.ico.gov.uk/) 
 * "About cookies" (www.aboutcookies.org). 
-
-What is a web beacon?
-------
-Web beacons are also sometimes referred to as ‘web bugs’ and are small single pixel transparent image files. They allow website owners to know when a visitor has reached their website, and are used in conjunction with cookies to allow further website tracking to be monitored. Again, these files are not viruses, but are useful in helping us to make your web surfing experience better.
