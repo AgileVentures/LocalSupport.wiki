@@ -6,7 +6,7 @@ We use Cookies (small text files used by websites to recognise you when you retu
 * Keep you logged in (when using a public computer you should always log out
 * To monitor and provide statistics about which pages are looked at and what searches people perform.
 
-HCA follow best practice for cookie use
+HCN follow best practice for cookie use
 
 A list of all the cookies used on this website by us, and our technology partners can be found in [...]
 
