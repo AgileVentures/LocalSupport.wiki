@@ -8,7 +8,7 @@ These cookies are used by Google to store user preferences and information when 
 Rails session cookie
 ----
 
-_ga
+\_ga
 ----
 
 Google Analytics cookie? from heroku, our hosting service
