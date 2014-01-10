@@ -1,4 +1,4 @@
-NID, SNID, PREF, khcookie
+APISID, HSID, NID, SID, PREF
 ----
 These cookies are used by Google to store user preferences and information when viewing pages with Google maps on them.
 
