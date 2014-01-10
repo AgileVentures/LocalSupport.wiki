@@ -11,7 +11,7 @@ Rails session cookie
 \_ga
 ----
 
-Google Analytics cookie? from heroku, our hosting service
+Google Universal Analytics cookie? from heroku, our hosting service
 
 cookie_policy_accepted
 ----
