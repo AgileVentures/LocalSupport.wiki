@@ -2,7 +2,7 @@ NID, SNID, PREF, khcookie
 ----
 These cookies are used by Google to store user preferences and information when viewing pages with Google maps on them.
 
-_LocalSupport_session
+\_LocalSupport\_session
 ----
 
 Rails session cookie
