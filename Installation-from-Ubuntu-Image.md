@@ -41,13 +41,21 @@ The following procedure can be used to install the LocalSupport development envi
 1. **Reboot** the VM.
 
 ### Setup the LocalSupport development environment
-1. Open a Terminal window and execute:
+1. To download and run the initial setup script for your VM
+
+  1. Open a Terminal window and execute:
 ```
-wget -qO- https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh | bash
+wget -q https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh
+```
+  1. Give the file execute permissions:
+```
+chmod u+x clean-ubuntu-install-1.sh
+```
+  1. Run the script:
+```
+./clean-ubuntu-install-1.sh
 ```
  Get another coffee... Note: This process takes several minutes (approx. 10-45 minutes) and requires that you provide the password multiple times.
-
- We have been seeing issues where the install scripts fail to pause, preventing you from typing your sudo password and causing the script to fail. One possible workaround is to [download](https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh) the above script, paste it into a .sh file, make the file executable and run it locally. We are working to resolve this issue to get you up and running and ready to contribute to the project in the easiest possible way.
 
 1. Close all terminal windows and open a new terminal session.
 1. Fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
@@ -59,11 +67,27 @@ git clone https://github.com/<yourname>/LocalSupport.git
 ```
 cd LocalSupport
 ```
-1. Run the app install script:
+1. Download and run the app install script:
+
+  1. Download with wget:
 ```
-wget -qO- https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-2.sh | bash
+wget -q https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-2.sh
+```
+  1. Change permissions
+```
+chmod u+x clean-ubuntu-install-2.sh
+```
+  1. Run the script
+```
+./clean-ubuntu-install-2.sh
 ```
 Note: This process takes another several minutes (approx. 10-45 minutes) and requires that you provide the password multiple times.  With this much coffee in your system, this will test your patience, you've been warned!
+
+1. You can now delete the downloaded shell scripts
+```
+rm clean-ubuntu-install-2.sh
+rm ../clean-ubuntu-install-1.sh
+```
 
 ### Optional:
 1. Add Web Developer Addon to firefox from https://addons.mozilla.org/en-US/firefox/addon/web-developer/
