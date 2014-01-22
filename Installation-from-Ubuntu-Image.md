@@ -46,6 +46,9 @@ The following procedure can be used to install the LocalSupport development envi
 wget -qO- https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh | bash
 ```
  Get another coffee... Note: This process takes several minutes (approx. 10-45 minutes) and requires that you provide the password multiple times.
+
+ We have been seeing issues where the install scripts fail to pause, preventing you from typing your sudo password and causing the script to fail. One possible workaround is to [download](https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh) the above script, paste it into a .sh file, make the file executable and run it locally. We are working to resolve this issue to get you up and running and ready to contribute to the project in the easiest possible way.
+
 1. Close all terminal windows and open a new terminal session.
 1. Fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
 1. Clone your new forked repo onto your VM.  Run the following from a terminal window:
