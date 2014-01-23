@@ -69,7 +69,9 @@ sudo apt-get install libpq-dev
 ####OSX
 
 Install the pg gem. You’ll need to include the following options to set your path and DDainclude the needed headers:
-	```gem install pg -- --with-pg-config=/Applications/Postgres93.app/Contents/MacOS/bin/pg_config --with-pg-include='/Applications/Postgres93.app/Contents/MacOS/include/'```
+```
+gem install pg -- --with-pg-config=/Applications/Postgres93.app/Contents/MacOS/bin/pg_config --with-pg-include='/Applications/Postgres93.app/Contents/MacOS/include/'
+```
 **Note that you may need to adjust these lines depending on the exact name of your Postgres.app application.  Example:  
 If your application is named Postgres93, then “Postgres.app” will need to be changed to “Postgres93.app” in both places.
 
