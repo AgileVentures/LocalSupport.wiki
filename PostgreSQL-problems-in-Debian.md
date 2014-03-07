@@ -2,50 +2,76 @@ I encountered a couple of problems when trying to do development and testing in 
 
 The first symptom was a complaint that a database could not be created because of a locale error. This can occur with `db:create` or `db:init` or `db:test:prepare`. Locale is what systems use to customize character set, sort order and date style to a particular culture. At LocalSupport, as of February 2014, our locale  is specified by the `encoding: unicode` line in [database.yml](https://github.com/AgileVentures/LocalSupport/blob/master/config/database.yml). An example of the error is:
 
-> `TODO`
+> ` bundle exec rake db:test:prepare
+> ...          
+> `PG::InvalidParameterValue: ERROR:  encoding UTF8 does not match locale en_GB
+> `DETAIL:  The chosen LC_CTYPE setting requires encoding LATIN1.
+> `: CREATE DATABASE "ls_test" ENCODING = 'unicode'
+> `/home/david2/.rvm/gems/ruby-1.9.3-p448/gems/activerecord-3.2.14/lib/active_record/connection_adapter
+> `s/postgresql_adapter.rb:650:in `exec'
+> ...
+
+When fixing this I came across user authentication errors like this:
+
+> `$ bundle exec rake db:create
+> `FATAL:  Peer authentication failed for user "postgres"
+> `Couldn't create database for {"adapter"=>"postgresql", "encoding"=>"unicode", "database"=>"ls_develo
+pment", "pool"=>5, "username"=>"postgres", "password"=>nil}
 
 ## Database user management in Debian ##
 
 User authentication errors look something like this:
 
-> $ bundle exec rake db:create
+> `$ bundle exec rake db:create
 > 
->             You no longer need to have jasmine.rake in your project, as it is now automatically load
+> `            You no longer need to have jasmine.rake in your project, as it is now automatically load
 ed
->             from the Jasmine gem. To silence this warning, set "USE_JASMINE_RAKE=true" in your envir
+>  `           from the Jasmine gem. To silence this warning, set "USE_JASMINE_RAKE=true" in your envir
 onment
->             or remove jasmine.rake.
+>  `           or remove jasmine.rake.
           
-> FATAL:  Peer authentication failed for user "postgres"
-> /home/david2/.rvm/gems/ruby-1.9.3-p448/gems/activerecord-3.2.14/lib/active_record/connection_adapter
+> `FATAL:  Peer authentication failed for user "postgres"
+> `/home/david2/.rvm/gems/ruby-1.9.3-p448/gems/activerecord-3.2.14/lib/active_record/connection_adapter
 s/postgresql_adapter.rb:1222:in `initialize'
 
-One solution is to change the postgres cluster settings so that the your unix `postgres` user automatically authenticates to the cluster. Edit `/etc/postgresql/9.1/main/pg_hba.conf` so that the first line is
+One solution is to change the postgres cluster settings so that the your unix `postgres` user automatically authenticates to the cluster. Edit the first uncommented line of `/etc/postgresql/9.1/main/pg_hba.conf` so that it looks like this:
 
-> local   all             postgres                                trust
+>` local   all             postgres                                trust
+
+(Usually you just have to swap `peer` for `trust`)
 
 Then reload the configs
 
-> sudo -u postgres /etc/init.d/postgresql reload
+>` sudo -u postgres /etc/init.d/postgresql reload
 
 ## Locale management in Debian ##
 
 You need to set the locale of the `postgres` unix user to be en_US.UTF-8, before you create a database cluster. A cluster is the place in your machine that stores a group of databases. A development machine probably one has one cluster, called, by default `9.1 main`. However, Debian probably created this cluster for you when it installed. If the default locale in your machine is wrong, you will need to 
 
-1. 
+1. Set the locale for the `postgres` unix user.
 
+> `$ sudo su - postgres
 TODO list commands to do this
 
-2. 
+2. Find out the name of your cluster
+
+> `$ pg_ls
+> `Version Cluster   Port Status Owner    Data directory                     Log file
+> `9.1     main      5432 down   postgres /var/lib/postgresql/9.1/main       /var/log/postgresql/postgr
+esql-9.1-main.log
+
+This one is called `9.1 main`.
+
+3. Drop the cluster
 !!! *WARNING* - the next command *deletes all the data*, tables, passwords and settings in all your PostgreSQL databases !!!
-TODO
 
-3. Create a new cluster
-TODO
+> `$ pg_dropcluster --stop 9.1 main
 
+4. Create a new cluster
 
+> `$ pg_createcluster 9.1 main
 
-4. Create, migrate and seed your LocalSupport databases as described in the normal installation instructions.  You should get normal NOTICEs such as:
+5. Create, migrate and seed your LocalSupport databases as described in the normal installation instructions.  You should get normal NOTICEs such as:
 
 > david2@methone:~/LocalSupport$ bundle exec rake db:test:prepare
 
