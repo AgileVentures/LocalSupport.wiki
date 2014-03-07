@@ -51,58 +51,81 @@ You need to set the locale of the `postgres` unix user to be en_US.UTF-8, before
 1. Set the locale for the `postgres` unix user.
 
 > `$ sudo su - postgres
-TODO list commands to do this
+
+    If your locale looks like this, move on to the next step.
+
+````
+postgres@methone:~$ locale
+LANG=en_US.UTF-8
+LC_CTYPE="en_US.UTF-8"
+LC_NUMERIC="en_US.UTF-8"
+LC_TIME="en_US.UTF-8"
+LC_COLLATE="en_US.UTF-8"
+LC_MONETARY="en_US.UTF-8"
+LC_MESSAGES="en_US.UTF-8"
+LC_PAPER="en_US.UTF-8"
+LC_NAME="en_US.UTF-8"
+LC_ADDRESS="en_US.UTF-8"
+LC_TELEPHONE="en_US.UTF-8"
+LC_MEASUREMENT="en_US.UTF-8"
+LC_IDENTIFICATION="en_US.UTF-8"
+LC_ALL=
+````
 
 2. Find out the name of your cluster
 
-> `$ pg_ls
-> `Version Cluster   Port Status Owner    Data directory                     Log file
+> `$ pg_ls`
+> `Version Cluster   Port Status Owner    Data directory                     Log file`
 > `9.1     main      5432 down   postgres /var/lib/postgresql/9.1/main       /var/log/postgresql/postgr
-esql-9.1-main.log
+esql-9.1-main.log`
 
-This one is called `9.1 main`.
+    This one is called `9.1 main`.
 
 3. Drop the cluster
-!!! *WARNING* - the next command *deletes all the data*, tables, passwords and settings in all your PostgreSQL databases !!!
+    !!! **WARNING** - the next command **deletes all the data**, tables, passwords and settings in all your PostgreSQL databases !!!
 
-> `$ pg_dropcluster --stop 9.1 main
+>     `$ pg_dropcluster --stop 9.1 main`
 
 4. Create a new cluster
 
-> `$ pg_createcluster 9.1 main
+>     `$ pg_createcluster 9.1 main`
 
 5. Create, migrate and seed your LocalSupport databases as described in the normal installation instructions.  You should get normal NOTICEs such as:
 
-> david2@methone:~/LocalSupport$ bundle exec rake db:test:prepare
+````
+david2@methone:~/LocalSupport$ bundle exec rake db:test:prepare`
 
->             You no longer need to have jasmine.rake in your project, as it is now automatically load
+            You no longer need to have jasmine.rake in your project, as it is now automatically load
 ed
->             from the Jasmine gem. To silence this warning, set "USE_JASMINE_RAKE=true" in your envir
+            from the Jasmine gem. To silence this warning, set "USE_JASMINE_RAKE=true" in your envir
 onment
->             or remove jasmine.rake.
+            or remove jasmine.rake.
           
-> NOTICE:  CREATE TABLE will create implicit sequence "categories_id_seq" for serial column "categorie
+NOTICE:  CREATE TABLE will create implicit sequence "categories_id_seq" for serial column "categorie
 s.id"
-> NOTICE:  CREATE TABLE / PRIMARY KEY will create implicit index "categories_pkey" for table "categori
+NOTICE:  CREATE TABLE / PRIMARY KEY will create implicit index "categories_pkey" for table "categori
 es"
-> ...
+...
+````
 
-When the cluster is successfully created, your databases and templates should all have the same encoding, collate and Ctype, as in this example:
+    When the cluster is successfully created, your databases and templates should all have the same encoding, collate and Ctype, as in this example:
 
-> ls_development=# \l
->                                     List of databases
->       Name      |  Owner   | Encoding |   Collate   |    Ctype    |   Access privileges   
-> ----------------+----------+----------+-------------+-------------+-----------------------
->  ls_development | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
->  ls_test        | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
->  postgres       | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
->  template0      | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
->                 |          |          |             |             | postgres=CTc/postgres
->  template1      | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
->                 |          |          |             |             | postgres=CTc/postgres
-> (5 rows)
+````
+ls_development=# \l
+                                    List of databases
+      Name      |  Owner   | Encoding |   Collate   |    Ctype    |   Access privileges   
+----------------+----------+----------+-------------+-------------+-----------------------
+ ls_development | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ ls_test        | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ postgres       | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ template0      | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
+                |          |          |             |             | postgres=CTc/postgres
+ template1      | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
+                |          |          |             |             | postgres=CTc/postgres
+(5 rows)
+````
 
-You can use Postgres commands to create databases that override the defaults in your system, but then you lose a lot of the automated help you get when you manage your Rails server with `rake` tasks.
+You can use Postgres commands to create databases that override the defaults in your system, but then you lose some of the automated help you get when you manage your Rails server with `rake` tasks.
 
 ## Further reading ##
 
@@ -110,5 +133,4 @@ You can use Postgres commands to create databases that override the defaults in 
 * Postgres commands to create database with non-standard locales are [in Chapter 22 of the manual (Localization)](http://www.postgresql.org/docs/current/static/multibyte.html#AEN33765).
 * http://stackoverflow.com/questions/6579621/lc-collate-and-lc-ctype-suport-for-utf-8-in-postgresql
 * https://code.google.com/p/winelocale/wiki/AddLocalesToDebian
-* http://www.debian.org/doc/manuals/intro-i18n/ch-locale.en.html
 * http://programming.aiham.net/2011/07/26/changing-locale-of-postgresql-db-cluster/
