@@ -40,7 +40,9 @@ s/postgresql_adapter.rb:1222:in `initialize'
 ...
 ````
 
-One solution is to change the postgres cluster settings so that the your unix `postgres` user automatically authenticates to the cluster. Edit the first uncommented line of `/etc/postgresql/9.1/main/pg_hba.conf` so that it looks like this:
+First, see [[Installation#peer authentication fails for user postgres]]
+
+Another quick solution is to change the postgres cluster settings so that the your unix `postgres` user automatically authenticates to the cluster. Edit the first uncommented line of `/etc/postgresql/9.1/main/pg_hba.conf` so that it looks like this:
 
 >` local   all             postgres                                trust`
 
