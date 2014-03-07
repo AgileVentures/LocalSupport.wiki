@@ -2,6 +2,8 @@
 2. [Run locally](Installation#run-locally)
 3. [Run tests](Installation#run-tests)
 4. [Issues](Installation#issues)
+5. [Sam's ubuntu install notes from EC2](Installation#Sam's ubuntu install notes from EC2)
+6. [Pair Programming with screen/ec2 notes](Installation#Pair Programming with screen/ec2 notes)
 
 ## Install
 
@@ -79,7 +81,7 @@ This will use a map called basic that you will set up next (you can change the n
 Now you want to edit the file pg_ident.conf (same directory as the previous file) to include the following line:
   basic         saasbook                postgres
 
-This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgre.
+This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgres.
 
 You now need to restart the postgre service so that it takes to the new configuration.  In the terminal run this command:
 
@@ -152,7 +154,15 @@ What this basically does is that it recompiles the gem's C extensions. While run
 
 Run the command with sudo
 
-     sudo bundle exec gem pristine nokogiri
+    sudo bundle exec gem pristine nokogiri
+
+### Postgres encoding does not match locale
+
+If, when you try to create database tables, you see errors like this
+
+    PG::InvalidParameterValue: ERROR:  encoding UTF8 does not match locale en_GB
+
+our notes on [[PostgreSQL problems in Debian]] may help you.
 
 ## Sam's ubuntu install notes from EC2
 
@@ -173,7 +183,7 @@ to run cucumber tests successfully we used:
 
 Also we needed [https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm) to get rvm sorted
 
-## Pair Programming with screen/ec2 notes:
+## Pair Programming with screen/ec2 notes
 
 * [http://tarnbarford.net/journal/pair-programming](http://tarnbarford.net/journal/pair-programming)
 * [http://blog.dustinkirkland.com/2009/04/teaching-class-with-gnu-screen.html](http://blog.dustinkirkland.com/2009/04/teaching-class-with-gnu-screen.html)
