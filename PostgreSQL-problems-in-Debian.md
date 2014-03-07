@@ -6,7 +6,27 @@ The first symptom was a complaint that a database could not be created because o
 
 ## Database user management in Debian ##
 
-TODO
+User authentication errors look something like this:
+
+> $ bundle exec rake db:create
+> 
+>             You no longer need to have jasmine.rake in your project, as it is now automatically load
+ed
+>             from the Jasmine gem. To silence this warning, set "USE_JASMINE_RAKE=true" in your envir
+onment
+>             or remove jasmine.rake.
+          
+> FATAL:  Peer authentication failed for user "postgres"
+> /home/david2/.rvm/gems/ruby-1.9.3-p448/gems/activerecord-3.2.14/lib/active_record/connection_adapter
+s/postgresql_adapter.rb:1222:in `initialize'
+
+One solution is to change the postgres cluster settings so that the your unix `postgres` user automatically authenticates to the cluster. Edit `/etc/postgresql/9.1/main/pg_hba.conf` so that the first line is
+
+> local   all             postgres                                trust
+
+Then reload the configs
+
+> sudo -u postgres /etc/init.d/postgresql reload
 
 ## Locale management in Debian ##
 
