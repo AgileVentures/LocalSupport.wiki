@@ -2,8 +2,8 @@
 2. [Run locally](Installation#run-locally)
 3. [Run tests](Installation#run-tests)
 4. [Issues](Installation#issues)
-5. [Sam's ubuntu install notes from EC2](Installation#Sam's ubuntu install notes from EC2)
-6. [Pair Programming with screen/ec2 notes](Installation#Pair Programming with screen/ec2 notes)
+5. [Sam's ubuntu install notes from EC2](Installation#sams ubuntu install notes from ec2)
+6. [Pair Programming with screen/ec2 notes](Installation#pair Programming with screenec2 notes)
 
 ## Install
 
