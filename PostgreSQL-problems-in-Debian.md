@@ -85,10 +85,9 @@ You need to set the locale of the `postgres` unix user to be en_US.UTF-8, before
 
 2. Find out the name of your cluster
 
-    > `$ pg_ls`
-    > `Version Cluster   Port Status Owner    Data directory                     Log file`
-    > `9.1     main      5432 down   postgres /var/lib/postgresql/9.1/main       /var/log/postgresql/postgr
-esql-9.1-main.log`
+        $ pg_ls
+        Version Cluster   Port Status Owner    Data directory                     Log file
+        9.1     main      5432 down   postgres /var/lib/postgresql/9.1/main       /var/log/postgresql/postgresql-9.1-main.log
 
     This one is called `9.1 main`.
 
