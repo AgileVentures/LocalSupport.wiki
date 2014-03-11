@@ -35,6 +35,7 @@ bundle exec rake db:categories
 bundle exec rake db:seed
 bundle exec rake db:cat_org_import
 bundle exec rake db:pages
+bundle exec rake db:import:emails[db/emails.csv]
 ```
 
 If you hit problems, review issues below, and ask us on Skype.
