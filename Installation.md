@@ -1,4 +1,6 @@
 1. [Install](Installation#install)
+ - [Ubuntu and VirtualBox](Installation#ubuntu-and-virtualbox-the-short-way)
+ - [Manual Installation](Installation#manual-installation-the-long-way)
 2. [Run locally](Installation#run-locally)
 3. [Run tests](Installation#run-tests)
 4. [Issues](Installation#issues)
@@ -7,30 +9,35 @@
 
 ## Install
 
+### Ubuntu and VirtualBox _(the short way)_
+The simplest way to get started is to use Ubuntu with VirtualBox inside virtual machine (similar to VM used in CS169.x).  Install instructions are available [here] (https://github.com/tansaku/LocalSupport/wiki/Installation-from-Ubuntu-Image).
+
+### Manual Installation _(the long way)_
+
 In order to work on LocalSupport, please fork and clone the project.
 
-1. Install Ruby 1.9.3-p448 (we haven't migrated to Ruby 2 yet)
-1. fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
-1. clone the new forked repo onto your dev machine
+1. Install Ruby 1.9.3-p484 (we haven't migrated to Ruby 2 yet)
+1. Fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
+1. Clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
-1. install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
-1. Install postgresql
-```
-sudo apt-get install libpq-dev
-```
+1. Install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
+1. Install postgreSQL - see [PostgreSQL install instructions below](Installation#postgresql-install)
 1. Install X virtual frame buffer
 ```
 sudo apt-get install xvfb
 ```
+For Debian 7 users, please follow these instructions to launch Xvfb as daemon : (https://github.com/tansaku/LocalSupport/wiki/Xvfb-on-Debian-7)
 1. `git checkout develop`
-1. run `bundle install` to get the gems
-1. run the following to get the database set up and import seed data
+1. Run `bundle install` to get the gems
+1. Run the following to get the database set up and import seed data
 ```ruby
+bundle exec rake db:create
 bundle exec rake db:migrate
 bundle exec rake db:categories
 bundle exec rake db:seed
 bundle exec rake db:cat_org_import
 bundle exec rake db:pages
+bundle exec rake db:import:emails[db/emails.csv]
 ```
 
 If you hit problems, review issues below, and ask us on Skype.
@@ -56,44 +63,105 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
 
 ## Issues
 
+### PostgreSQL Install
+
+####Linux
+```
+sudo apt-get install libpq-dev
+```
+####OSX
+
+Install the pg gem. You’ll need to include the following options to set your path and DDainclude the needed headers:
+```
+gem install pg -- --with-pg-config=/Applications/Postgres93.app/Contents/MacOS/bin/pg_config --with-pg-include='/Applications/Postgres93.app/Contents/MacOS/include/'
+```
+**Note that you may need to adjust these lines depending on the exact name of your Postgres.app application.  Example:  
+If your application is named Postgres93, then “Postgres.app” will need to be changed to “Postgres93.app” in both places.
+
+install: [http://postgresapp.com/](http://postgresapp.com/)
+
+We recommend installing: [http://postgresapp.com/](http://postgresapp.com/)
+
+1. First error is usually "role 'postgres' does not exist (PG::ConnectionBad)"
+
+2. Resolve this by running ```CREATE USER postgres CREATEDB;``` from the psql prompt (click the elephant icon and select "open psql" OR ```createuser -s -r postgres``` from command line if you have psql in your path
+
+Another error occurs on OSX without "host: localhost" in the database.yml
+`could not connect to server: No such file or directory
+ Is the server running locally and accepting
+ connections on Unix domain socket "/var/pgsql_socket/.s.PGSQL.5432"?`
+
+if psql doesn't run from the command line try: add ```export PATH="/usr/local/bin:$PATH"``` to your ```.bash_profile```
+to make sure you are talking to the postgres.app that's installed rather than the non-running postgresql that comes with OSX
+
+OSX no longer needs host: localhost in database.yml if you ```export PG_HOST=localhost``` in ```.bash_profile```
+
+####Could not connect to server: No such file or directory
+```
+could not connect to server: No such file or directory
+	Is the server running locally and accepting
+	connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
+```
+
+If you receive this error run
+```
+sudo apt-get install postgresql
+```
+
 ####Peer authentication fails for user postgres
 
 On Ubuntu, you will likely encounter an error with the following message:
 
-authentication failed for user “postgres”
+`authentication failed for user "postgres"`
 
 The underlying problem is that postgres is set up to authenticate postgresql usernames based on the Linux usernames.  But your Linux user is not likely called "postgres" like the yml configuration is setup to login as on LS.  
 
 If you search around, you will likely find links telling you to change authentication methods and use a password.  But you can actually stick with peer authentication and the little bit of added security of only having local connections by doing the following:
 
-You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under etc/postgresql/9.1/main/pg_hba.conf (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
+You must edit the pg_hba.conf file to use a map with peer authentication (more on this here[http://www.postgresql.org/docs/9.1/static/auth-username-maps.html]).  The location of this file may vary depending on your installation but may be under `/etc/postgresql/9.1/main/pg_hba.conf` (where 9.1 depends on your version).  You should change the line in the file that reads as follows:
 
-local   all             postgres                             peer
+`local   all             postgres                             peer`
 
 
 You want to edit it to be :
 
-local   all             postgres                                peer map=basic
+`local   all             postgres                                peer map=basic`
 
 
 This will use a map called basic that you will set up next (you can change the name of the map as long as you change it in the next step as well).
 
 Now you want to edit the file pg_ident.conf (same directory as the previous file) to include the following line:
-  basic         saasbook                postgres
+`basic         saasbook                postgres`
 
 This will map your Linux system name (in my example saasbook if you're using the VM) to the name expected by postgres.
 
 You now need to restart the postgre service so that it takes to the new configuration.  In the terminal run this command:
 
-sudo /etc/init.d/postgresql restart
+`sudo /etc/init.d/postgresql restart`
 
 Now you should be able to locally authenticate with postgres and no password.
+
+Alternatively, if you are not too concerned with security, you can just change the authentication type to trust:
+
+```
+# Database administrative login by Unix domain socket
+local   all   postgres      trust
+
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+# "local" is for Unix domain socket connections only
+local   all             all                                     trust
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            trust
+# IPv6 local connections:
+host    all             all             ::1/128                 md5
+```
+this will allow any local connection to the database to be established without a password.
 
 ### Illformed requirement issue
 
 You will likely encounter this error:
 
-    Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
+     Installing rdoc (3.12.2) Invalid gemspec in [/usr/local/lib/ruby/gems/1.9.1/specifications/ZenTest-4.9.0.gemspec]: Illformed requirement ["< 2.1, >= 1.8"]
 
 Resolution described here: [http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306](http://stackoverflow.com/questions/15006181/zentest-errors-preventing-autotest-from-running/15006306#15006306)  Also mentioned here with alternate solution [https://github.com/seattlerb/zentest/issues/40](https://github.com/seattlerb/zentest/issues/40) NOTE: stable fix appears to involve: "upgrade rubygems, uninstall zentest and reinstall zentest." (If you don't want to edit the gemspec file, you will need rubygems version 1.8.24 or later.) 
 
@@ -130,7 +198,7 @@ The following stackoverflow link contains the solution which is to add the execj
 
 The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise pangolin", or later, run: 
 
-    sudo apt-get install libqtwebkit-dev
+     sudo apt-get install libqtwebkit-dev
 
 This command also works on Debian 7.
 
@@ -163,23 +231,24 @@ If, when you try to create database tables, you see errors like this
     PG::InvalidParameterValue: ERROR:  encoding UTF8 does not match locale en_GB
 
 our notes on [[PostgreSQL problems in Debian]] may help you.
+=======
 
 ## Sam's ubuntu install notes from EC2
 
-    sudo apt-get install ruby-dev
-    sudo apt-get install libpq-dev
-    sudo apt-get install libicu-dev
+     sudo apt-get install ruby-dev
+     sudo apt-get install libpq-dev
+     sudo apt-get install libicu-dev
 
 as well as some things above, and also need some xvfb as well
 
-    sudo apt-get install xvfb
-    Xvfb :1 -screen 0 1280x768x24 &
-    export DISPLAY=:1
+     sudo apt-get install xvfb
+     Xvfb :1 -screen 0 1280x768x24 &
+     export DISPLAY=:1
 
 Apparently one can search packages.ubuntu.com to see which packages are missing
 to run cucumber tests successfully we used:
 
-    bundle exec rake cucumber
+     bundle exec rake cucumber
 
 Also we needed [https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm) to get rvm sorted
 
