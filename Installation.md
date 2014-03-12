@@ -10,7 +10,7 @@
 ## Install
 
 ### Ubuntu and VirtualBox _(the short way)_
-The simplest way to get started is to use Ubuntu with VirtualBox inside virtual machine (similar to VM used in CS169.x).  Install instructions are available [here] (https://github.com/tansaku/LocalSupport/wiki/Installation-from-Ubuntu-Image).
+The simplest way to get started is to use Ubuntu with VirtualBox inside virtual machine (similar to VM used in CS169.x).  Install instructions are available [here] (Installation-from-Ubuntu-Image).
 
 ### Manual Installation _(the long way)_
 
