@@ -45,7 +45,7 @@ The following procedure can be used to install the LocalSupport development envi
 
   1. Open a Terminal window and execute:
 ```
-wget -q https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-1.sh
+wget -q https://raw.github.com/AgileVentures/LocalSupport/develop/clean-ubuntu-install-1.sh
 ```
   1. Give the file execute permissions:
 ```
@@ -58,7 +58,7 @@ chmod u+x clean-ubuntu-install-1.sh
  Get another coffee... Note: This process takes several minutes (approx. 10-45 minutes) and requires that you provide the password multiple times.
 
 1. Close all terminal windows and open a new terminal session.
-1. Fork the http://github.com/tansaku/LocalSupport repo (fork button at top right of github web interface)
+1. Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface)
 1. Clone your new forked repo onto your VM.  Run the following from a terminal window:
 ```
 git clone https://github.com/<yourname>/LocalSupport.git
@@ -71,7 +71,7 @@ cd LocalSupport
 
   1. Download with wget:
 ```
-wget -q https://raw.github.com/pchokron/LocalSupport/clean-ubuntu-install/clean-ubuntu-install-2.sh
+wget -q https://raw.github.com/AgileVentures/LocalSupport/develop/clean-ubuntu-install-2.sh
 ```
   1. Change permissions
 ```
