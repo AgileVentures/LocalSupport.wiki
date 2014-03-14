@@ -46,7 +46,7 @@ If you hit problems, review issues below, and ask us on Skype.
 
 1. Authorize the demo user to use the app
 
-''''
+````
 david2@methone:~/LocalSupport$ bundle exec rails c
 Loading development environment (Rails 3.2.14)
 1.9.3p448 :001 > User.find_by_email("admin@harrowcn.org.uk")
@@ -59,7 +59,7 @@ Loading development environment (Rails 3.2.14)
    (0.5ms)  COMMIT
  => true 
 1.9.3p448 :003 > 
-''''
+````
 
 ## Run locally
 and then in principle you can run rails server and see that app running locally.
