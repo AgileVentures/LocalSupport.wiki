@@ -44,23 +44,6 @@ If you hit problems, review issues below, and ask us on Skype.
 
 [Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
 
-1. Authorize the demo user to use the app
-
-````
-david2@methone:~/LocalSupport$ bundle exec rails c
-Loading development environment (Rails 3.2.14)
-1.9.3p448 :001 > User.find_by_email("admin@harrowcn.org.uk")
-  User Load (2.5ms)  SELECT "users".* FROM "users" WHERE "users"."email" = 'admin@harrowcn.org.uk' LIMIT 1
- => #<User id: 1, email: "admin@harrowcn.org.uk", encrypted_password: "$2a$10$PZXOez2lsT2eVgUdk6/9aunwcWEHZQXQb1TQMhSiHU0j...", reset_password_token: nil, reset_password_sent_at: nil, remember_created_at: nil, sign_in_count: 0, current_sign_in_at: nil, last_sign_in_at: nil, current_sign_in_ip: nil, last_sign_in_ip: nil, created_at: "2014-03-13 18:52:42", updated_at: "2014-03-13 18:52:42", admin: true, organization_id: nil, confirmation_token: nil, confirmed_at: "2014-03-13 18:52:42", confirmation_sent_at: nil, unconfirmed_email: nil, pending_organization_id: nil, invitation_token: nil, invitation_created_at: nil, invitation_sent_at: nil, invitation_accepted_at: nil, invitation_limit: nil, invited_by_id: nil, invited_by_type: nil> 
-1.9.3p448 :002 > User.find_by_email("admin@harrowcn.org.uk").confirm!
-  User Load (1.0ms)  SELECT "users".* FROM "users" WHERE "users"."email" = 'admin@harrowcn.org.uk' LIMIT 1
-  Organization Load (2.3ms)  SELECT "organizations".* FROM "organizations" WHERE "organizations"."email" = 'admin@harrowcn.org.uk' LIMIT 1
-   (0.2ms)  BEGIN
-   (0.5ms)  COMMIT
- => true 
-1.9.3p448 :003 > 
-````
-
 ## Run locally
 and then in principle you can run rails server and see that app running locally.
 
