@@ -231,6 +231,7 @@ If, when you try to create database tables, you see errors like this
     PG::InvalidParameterValue: ERROR:  encoding UTF8 does not match locale en_GB
 
 our notes on [[PostgreSQL problems in Debian]] may help you.
+
 =======
 
 ## Sam's ubuntu install notes from EC2
