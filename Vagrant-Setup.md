@@ -1,3 +1,5 @@
+# This is a work in progress!!
+
 * Install VirtualBox
 * Install Vagrant
 
@@ -8,6 +10,10 @@
 - If vagrant command not found, log out and in.
 - They also have 64-bit. The name precise32 is just a string that maps to the base image to use in the Vagrantfile.
 - `vagrant up` will start up the VM, and provision it by executing ubuntu-install.sh since it is the first time.
+- `vagrant ssh` will give you access to the new ubuntu box
+- then `wget -q https://raw.github.com/AgileVentures/LocalSupport/develop/ubuntu-install.sh`
+
+IN PROGRESS
 - After that first launch, to have it re-run provision script, start it with: `vagrant up --provision`, or `vagrant provision`
 - `vagrant reload` will restart the VM and pick up any changes to the Vagrantfile, can also be run with `--provision`
 - You can ssh into it with `vagrant ssh`
