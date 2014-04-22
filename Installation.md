@@ -90,6 +90,12 @@ Another error occurs on OSX without "host: localhost" in the database.yml
  Is the server running locally and accepting
  connections on Unix domain socket "/var/pgsql_socket/.s.PGSQL.5432"?`
 
+Postgres may have put its socket in an unexpected place, such as `/private/tmp`, and it may be a hidden file. In this example below, we symlink it to where it needs to be.
+````
+sudo mkdir /var/pgsql_socket/ 
+sudo ln -s /private/tmp/.s.PGSQL.5432 /var/pgsql_socket/ 
+````
+
 if psql doesn't run from the command line try: add ```export PATH="/usr/local/bin:$PATH"``` to your ```.bash_profile```
 to make sure you are talking to the postgres.app that's installed rather than the non-running postgresql that comes with OSX
 
