@@ -237,6 +237,23 @@ If, when you try to create database tables, you see errors like this
 
 our notes on [[PostgreSQL problems in Debian]] may help you.
 
+### No source for ruby-1.9. ...
+
+In 2014, David came across this error when running ```bundle install``` (under rvm on Debian)
+ 
+    No source for ruby-1.9.3-p545 provided with debugger-ruby_core_source gem.
+    ...
+    Make sure that `gem install debugger -v '1.6.1'` succeeds before bundling.
+
+The fix seems to be simply to run
+
+```
+gem install debugger
+bundle install
+```
+
+and repeat for any other gems that stop your bundle install task.
+
 =======
 
 ## Sam's ubuntu install notes from EC2
