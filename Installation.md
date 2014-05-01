@@ -1,5 +1,6 @@
 1. [Install](Installation#install)
- - [Ubuntu and VirtualBox](Installation#ubuntu-and-virtualbox-the-short-way)
+ - [Vagrant and VirtualBox](Installation#vagrant-and-virtualbox-the-short-way)
+ - [Ubuntu and VirtualBox](Installation#ubuntu-and-virtualbox-the-medium-way)
  - [Manual Installation](Installation#manual-installation-the-long-way)
 2. [Run locally](Installation#run-locally)
 3. [Run tests](Installation#run-tests)
