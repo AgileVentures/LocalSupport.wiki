@@ -16,3 +16,7 @@
 1. `rails s`
 1. open http://localhost:3003/ on host to see running app
 1. other vagrant commands are `vagrant halt` => stopping, and `vagrant destroy` => permanently delete VM
+
+*Note:* Possible error with the Vagrant install on Windows 8:  Errno::ETXTBSY in OrganizationsController#index   Text file busy ... etc.
+
+This SO post suggests setting the version of the sass gem in the Gemfile to 3.2.10 and that made it work:  [http://stackoverflow.com/questions/19124367/rails-app-on-percise32-vagrant-box-assets-get-text-file-busy-error-errnoe](http://stackoverflow.com/questions/19124367/rails-app-on-percise32-vagrant-box-assets-get-text-file-busy-error-errnoe)
