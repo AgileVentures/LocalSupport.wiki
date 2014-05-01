@@ -10,11 +10,11 @@
 ## Install
 
 ### Vagrant and VirtualBox _(the short way)_
-The simplest way to get started is to use Vagrant with VirtualBox.  Install instructions are available [here] (Installation-with-Vagrant)
+The simplest way to get started is to use Vagrant with VirtualBox.  See the [Vagrant Install instructions](Installation-with-Vagrant)
 
 
 ### Ubuntu and VirtualBox _(the medium way)_
-Another way to get started is to use Ubuntu with VirtualBox inside virtual machine (similar to VM used in CS169.x).  Install instructions are available [here] (Installation-from-Ubuntu-Image).
+Another way to get started is to use Ubuntu with VirtualBox inside virtual machine (similar to VM used in CS169.x).  See the [Ubuntu Image Install instructions](Installation-from-Ubuntu-Image).
 
 ### Manual Installation _(the long way)_
 
