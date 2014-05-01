@@ -1,6 +1,6 @@
 1. install VirtualBox from https://www.virtualbox.org/wiki/Downloads
 1. install Vagrant from http://www.vagrantup.com/
-1. fork on github: https://github.com/AgileVentures/AutoGraderExamples
+1. fork on github: https://github.com/AgileVentures/LocalSupport
 1. install Git on your machine
 1. on Windows add "C:\Program Files (x86)\Git\bin" (or the correct path on your machine) to your Path environment variable
 1. ON YOUR HOST: clone your fork of LocalSupport
