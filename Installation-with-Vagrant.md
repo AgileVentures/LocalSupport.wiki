@@ -3,11 +3,11 @@
 1. fork on github: https://github.com/AgileVentures/AutoGraderExamples
 1. install Git on your machine
 1. on Windows add "C:\Program Files (x86)\Git\bin" (or the correct path on your machine) to your Path environment variable
-1. ON YOUR HOST: clone your repo
+1. ON YOUR HOST: clone your fork of LocalSupport
 1. cd to the cloned directory
 1. edit that Vagrantfile if you want the vm to use other than 1024 Mb memory and 1 cpu
-1. vagrant box add hashicorp/precise32 => new-style image if you have new Vagrant.
-1. on older versions of Vagrant: vagrant box add precise32 and remove the same bit from Vagrantfile.
+1. `vagrant box add hashicorp/precise32` => new-style image if you have new Vagrant.
+1. on older versions of Vagrant: `vagrant box add precise32` and remove 'hashicorp/' from Vagrantfile.
 1. `vagrant up` => launches and provisions vm if first run, will take > 10 mins
 1. `vagrant ssh` => command line access
 1. `cd /LocalSupport`
