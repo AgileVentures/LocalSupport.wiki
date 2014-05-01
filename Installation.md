@@ -10,7 +10,7 @@
 ## Install
 
 ### Vagrant and VirtualBox _(the short way)_
-The simplest way to get started is to use Vagrant with VirtualBox.  See the [Vagrant Install instructions](Installation-with-Vagrant)
+The simplest way to get started is to use Vagrant with VirtualBox.  See the [Vagrant Install instructions](Installation-with-Vagrant).
 
 
 ### Ubuntu and VirtualBox _(the medium way)_
