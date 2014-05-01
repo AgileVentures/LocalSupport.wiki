@@ -1,6 +1,7 @@
 * [Project Overview](wiki/Project-Overview)
 
 * [Installation notes](wiki/installation)
+    * [[Installation with Vagrant]] (fastest)
     * [[PostgreSQL problems in Debian]]
 
 * [Notes](wiki/Notes)
