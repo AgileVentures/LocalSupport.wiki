@@ -18,4 +18,4 @@
 ### Issues
 If you encounter any issues or trouble, please browse the [issues in our installation notes](wiki/installation#issues), then search the [issues tracker](https://github.com/tansaku/LocalSupport/issues), and if necessary open a new issue describing the problem in detail including information about platforms, versions etc. 
 
-https://github.com/tansaku/LocalSupport/issues
+https://github.com/AgileVentures/LocalSupport/issues
