@@ -2,6 +2,7 @@
 
 * [Installation notes](wiki/installation)
     * [[Installation with Vagrant]] (fastest)
+    * [[Feature flags]]
     * [[PostgreSQL problems in Debian]]
 
 * [Notes](wiki/Notes)
