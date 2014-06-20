@@ -2,7 +2,7 @@ Feature flags are provided by, and documented in, `class Feature` in [feature.rb
 
 We use feature flags to deploy incomplete code for large features, with the entry points turned off. This makes integration easier (shorter-lived branches) and supports continuous deployment. See [Martin Fowler's 2009 article](http://martinfowler.com/bliki/FeatureToggle.html). In the future, we might want to allow site operators to turn off some features that their users don't want.
 
-As of 2014, Feature uses ActiveRecord, but we aren't coupled to that. We could keep the same API if we used to memcached or redis, or even the rollout gem (based on redis.)
+As of 2014, Feature uses ActiveRecord, but we aren't coupled to that. We could keep the same API if we switched the backend to memcached or redis, or even the rollout gem (based on redis.)
 
 The first deployment (of June 2014) provides two flags.
 
