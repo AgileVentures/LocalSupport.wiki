@@ -1,6 +1,6 @@
 ## Configuration of Xvfb on Debian 7
 
-On Debian 7, you need to launch X virtual frame buffer with a init script to launch cucumber tests with javascript :
+On Debian 7, you can launch X virtual frame buffer with an init script to launch cucumber tests with javascript :
 
 1. Create a init script
 ```
