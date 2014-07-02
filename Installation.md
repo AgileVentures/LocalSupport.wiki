@@ -275,8 +275,11 @@ as well as some things above, and also need some xvfb as well
      Xvfb :1 -screen 0 1280x768x24 &
      export DISPLAY=:1
 
-Apparently one can search packages.ubuntu.com to see which packages are missing
-to run cucumber tests successfully we used:
+(Need to run the latter two commands each time you reboot the machine.)
+
+Apparently one can search [packages.ubuntu.com](http://packages.ubuntu.com) to see which packages are missing.
+
+To run cucumber tests successfully we used:
 
      bundle exec rake cucumber
 
