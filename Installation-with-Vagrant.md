@@ -10,7 +10,7 @@
 1. on older versions of Vagrant: `vagrant box add precise32` and remove 'hashicorp/' from Vagrantfile.
 1. `vagrant up` => launches and provisions vm if first run, will take > 10 mins
 1. `vagrant ssh` => command line access
-1. `cd /LocalSupport`
+1. `cd /LocalSupport` on Mac OS X and Linux.  If on Windows, the LocalSupport app directory might live above the home folder, ie cd ../../LocalSupport might be required.
 1. `bundle exec rake spec` => run unit tests
 1. `xvfb-run bundle exec rake cucumber` => run feature tests (takes > 2 min)
 1. `rails s`
