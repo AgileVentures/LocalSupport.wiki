@@ -222,6 +222,17 @@ Note that on Mac, even after performing the aforementioned install, you are like
 
 After that try running `bundle install` again. 
 
+### An error occurred while installing nokogiri
+
+May also say 'the compiler failed to generate an executable file. (RuntimeError) You have to install development tools first.'
+
+There are various solutions for this online, but most recently the following worked on OSX Mountain Lion
+
+```sh
+bundle config build.nokogiri --use-system-libraries
+bundle update nokogiri
+```
+
 ### Warning: Nokogiri was built against LibXML version 2.8.0, but has dynamically loaded 2.9.0
 
 You will likely encounter this warning while running the specs and features.
