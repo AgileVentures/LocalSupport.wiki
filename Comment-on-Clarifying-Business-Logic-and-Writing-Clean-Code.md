@@ -92,4 +92,31 @@ I don't think there is such an array of different resource type and users to war
 
 It has already lead me to ask myself, _Can a site user, apply for admin_org status on several organisations simultaneously?_, _How do I stop a persistent user from re-applying ? (I slipped in a new state banned)._, _I additionally introduced a level 1 state Site_user, so that new users (users who's email address has not yet been confirmed) and therefore should not be able to apply for org_admin status._
 
-The ultimate solution would be to be able to describe the business logic and get it agreed first in Cucumber, and then auto-magically generate the state machine and permissioning ruby code, from that. Maybe then would be a time to have an html permissioning matrix for the customer to edit, however I'm not sure that the business logic can be entirely soft, since even using Cucumber, we're inventing our own DSL. Maybe a usefull half-way-measure would be to reveal the _rules_ (described in the DSL) somewhere for the _site admin_ to read.
+The ultimate solution would be to be able to describe the business logic and get it agreed first in Cucumber, and then auto-magically generate the state machine and permissioning ruby code, from that. Maybe then would be a time to have an html permissioning matrix for the customer to edit, however I'm not sure that the business logic can be entirely soft, since even using Cucumber, we're inventing our own DSL. Maybe a useful half-way-measure would be to reveal the _rules_ (described in the DSL) somewhere for the _site admin_ to read.
+
+What would the business logic look like ?
+
+The public can, 
+- read the public content
+- register and become a new user
+
+A New user can,
+- login and logout
+- edit own profile
+- confirm own email address and become a Site User
+- read site content
+- cancel own membership
+
+A Site user can,
+- apply as volunteer for job
+- apply for one organisation admin status and become Site user awaiting organisation admin review
+
+The Site admin can,
+- edit all content
+- review users awaiting organisation admin review by,
+  - approving request
+  - rejecting request
+  - cancelling review
+  - banning user
+
+...
