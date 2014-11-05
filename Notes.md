@@ -17,3 +17,9 @@ Is this the real sequence?
 * Refactor underlying code
 * Refactor rspec
 * Refactor cucumber
+
+## Test scripts
+
+We frequently use Capybara's [`has_xpath`](https://github.com/jnicklas/capybara/blob/master/lib/capybara/node/matchers.rb#L132) method in our view specs and cucumber steps.  This XPath cheatsheet from Microsoft has been useful:
+
+* [MSDN XPath Examples](http://msdn.microsoft.com/en-us/library/ms256086.aspx)
