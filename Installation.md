@@ -70,6 +70,9 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
 
 ## Issues
 
+### Heroku 
+See [the notes on deploying to heroku](https://github.com/AgileVentures/LocalSupport/wiki/Deploying-to-Heroku)
+
 ### PostgreSQL Install
 
 ####Linux
