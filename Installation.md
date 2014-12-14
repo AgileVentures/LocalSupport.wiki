@@ -21,7 +21,7 @@ Another way to get started is to use Ubuntu with VirtualBox inside virtual machi
 
 In order to work on LocalSupport, please fork and clone the project.
 
-1. Install Ruby 1.9.3-p484 (we haven't migrated to Ruby 2 yet)
+1. Install Ruby 2.0.0
 1. Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface)
 1. Clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
