@@ -7,8 +7,8 @@ In order to work on LocalSupport on Mac, please fork and clone the project.
 1. Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface)
 1. Clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
-1. Install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
-For Mac, install Homebrew (if you don't have it already), then run brew install qt. Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. If you do have homebrew, run the following: 
+1. Install Qt webkit headers  
+Install Homebrew (if you don't have it already), then run brew install qt. Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. If you do have homebrew, run the following: 
 
 ```
 brew update
@@ -17,9 +17,9 @@ brew update
 ```
 brew install qt
 ```
-1. Install postgreSQL - see [PostgreSQL install instructions below](Installation#postgresql-install)
+1. Install postgreSQL 
 
-For Mac, type the following onto command line:
+Type the following into command line:
 ```
 psql
 ```
@@ -76,3 +76,9 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
     bundle exec rake autotest
 
 After that try running bundle install again.
+
+Issues
+-------
+
+* If you are having issues with PostgresQL - see [PostgreSQL install instructions](Installation#postgresql-install)
+* If you are having issues innstalling Qt webkit headers- see [capybara-webkit gem](Installation#capybara-webkit-gem)
