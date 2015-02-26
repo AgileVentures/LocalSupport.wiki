@@ -21,7 +21,7 @@ Type "help" for help.
 username=# 
 ```
 username should be your name. Next to that type the following: 
-`ALTER ROLE "postgres" WITH CREATEDB;`
+`ALTER ROLE "postgres" WITH CREATEDB`
 1. Install X virtual frame buffer
     `sudo apt-get install xvfb`
 1. `git checkout develop`
