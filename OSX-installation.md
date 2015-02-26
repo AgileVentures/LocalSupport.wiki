@@ -9,31 +9,23 @@ In order to work on LocalSupport on Mac, please fork and clone the project.
 1. `cd LocalSupport`
 1. Install Qt webkit headers  
 Install Homebrew (if you don't have it already), then run brew install qt. Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. If you do have homebrew, run the following: 
-
 `brew update`
-
 `brew install qt`
-
 1. Install postgreSQL 
-
 Type the following into command line:
 `psql`
 Then you should see this:
 `psql (9.3.4)
 Type "help" for help.
-
 username=# 
 `
 username should be your name. Next to that type the following: 
 `ALTER ROLE "postgres" WITH CREATEDB;`
-
 1. Install X virtual frame buffer
-
     `sudo apt-get install xvfb`
 1. `git checkout develop`
 1. Run `bundle install` to get the gems
 1. Run the following to get the database set up and import seed data
-
     ```ruby
     bundle exec rake db:create
     bundle exec rake db:migrate
