@@ -15,10 +15,11 @@ Install Homebrew (if you don't have it already), then run brew install qt. Then 
 Type the following into command line:
 `psql`
 Then you should see this:
-`psql (9.3.4)
+```
+psql (9.3.4)
 Type "help" for help.
 username=# 
-`
+```
 username should be your name. Next to that type the following: 
 `ALTER ROLE "postgres" WITH CREATEDB;`
 1. Install X virtual frame buffer
