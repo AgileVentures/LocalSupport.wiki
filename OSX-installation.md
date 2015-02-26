@@ -7,22 +7,22 @@ In order to work on LocalSupport on Mac, please fork and clone the project.
 1.  Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface)
 1. Clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
-1. Install Qt webkit headers  
-* Install Homebrew (if you don't have it already). If you do have Homebrew, run the following
+1. Install Qt webkit headers
+Install Homebrew (if you don't have it already). If you do have Homebrew, run the following
 `brew update`
-* after brew is installed or updated, type
+after brew is installed or updated, type
 `brew install qt`
-* Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. 
+Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. 
 1. Install postgreSQL
-* Type the following into command line
+Type the following into command line
 `psql`
-* Then you should see this
+Then you should see this
 ```
 psql (9.3.4)
 Type "help" for help.
 username=# 
 ```
-* username should be your name. Next to that type the following 
+username should be your name. Next to that type the following 
 `ALTER ROLE "postgres" WITH CREATEDB`
 1. Install X virtual frame buffer
     `sudo apt-get install xvfb`
