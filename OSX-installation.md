@@ -26,10 +26,12 @@ username should be your name. Next to that type the following:
 ALTER ROLE "postgres" WITH CREATEDB
 ```
 1. Install X virtual frame buffer
+
     `sudo apt-get install xvfb`
 1. `git checkout develop`
 1. Run `bundle install` to get the gems
 1. Run the following to get the database set up and import seed data
+
     ```ruby
     bundle exec rake db:create
     bundle exec rake db:migrate
@@ -40,7 +42,6 @@ ALTER ROLE "postgres" WITH CREATEDB
     bundle exec rake db:import:emails[db/emails.csv]
     ```
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
-
 If you hit problems, ask us on Slack chat.
 
 [Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
