@@ -20,7 +20,8 @@ Then you should be able to run gem install capybara-webkit -v '1.0.0' successful
 1. Install postgreSQL
 Type the following into command line
 ```
-psql```
+psql
+```
 Then you should see this
 ```
 psql (9.3.4)
