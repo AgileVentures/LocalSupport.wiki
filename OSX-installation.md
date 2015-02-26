@@ -1,17 +1,14 @@
 Notes on OSX installation
+==========================
 
-capybara-webkit gem
--------------------
-### Manual Installation _(the long way)_
-
-In order to work on LocalSupport, please fork and clone the project.
+In order to work on LocalSupport on Mac, please fork and clone the project.
 
 1. Install Ruby 2.0.0
 1. Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface)
 1. Clone the new forked repo onto your dev machine
 1. `cd LocalSupport`
 1. Install Qt webkit headers - see [capybara-webkit gem below](Installation#capybara-webkit-gem)  
-Install Homebrew, if you don't have it already, then run brew install qt. Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. If you do have homebrew, run the following: 
+For Mac, install Homebrew (if you don't have it already), then run brew install qt. Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully. If you do have homebrew, run the following: 
 
 ```
 brew update
@@ -22,7 +19,7 @@ brew install qt
 ```
 1. Install postgreSQL - see [PostgreSQL install instructions below](Installation#postgresql-install)
 
-Type the following onto command line:
+For Mac, type the following onto command line:
 ```
 psql
 ```
@@ -33,7 +30,7 @@ Type "help" for help.
 
 username=# 
 ```
-username will be your name. Next to that type the following: 
+username should be your name. Next to that type the following: 
 ```
 ALTER ROLE "postgres" WITH CREATEDB;
 ```
@@ -55,7 +52,7 @@ ALTER ROLE "postgres" WITH CREATEDB;
     ```
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
 
-If you hit problems, review issues below, and ask us on Slack chat.
+If you hit problems, ask us on Slack chat.
 
 [Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
 
@@ -79,33 +76,3 @@ and then when you start any BDD or TDD ensure autotest is running in the backgro
     bundle exec rake autotest
 
 After that try running bundle install again.
-
-Installing database
---------------------- 
-
-Type the following onto command line:
-```
-psql
-```
-Then you should see this:
-```
-psql (9.3.4)
-Type "help" for help.
-
-username=# 
-```
-username will be your name. Next to that type the following: 
-```
-ALTER ROLE "postgres" WITH CREATEDB;
-```
-You should then be able to go through the following steps: 
-
-```
-bundle exec rake db:create
-bundle exec rake db:migrate
-bundle exec rake db:categories
-bundle exec rake db:seed
-bundle exec rake db:cat_org_import
-bundle exec rake db:pages
-bundle exec rake db:import:emails[db/emails.csv]
-```
