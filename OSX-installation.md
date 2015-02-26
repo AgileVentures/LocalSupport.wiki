@@ -12,11 +12,13 @@ Install Homebrew (if you don't have it already). If you do have Homebrew, run `b
 after brew is installed or updated, type `brew install qt`. This will allow you to install capybara-webkit -v '1.0.0' successfully 
 1. Install postgreSQL
 Type `psql`into command line. Then you should see this
+
 ```
 psql (9.3.4)
 Type "help" for help.
 username=# 
 ```
+
 Username should be your name. Next to that type `ALTER ROLE "postgres" WITH CREATEDB`
 1. Install X virtual frame buffer
     `sudo apt-get install xvfb`
