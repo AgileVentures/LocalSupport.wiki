@@ -11,7 +11,7 @@ In order to work on LocalSupport on Mac, please fork and clone the project.
 Install Homebrew (if you don't have it already). If you do have Homebrew, run `brew update`
 after brew is installed or updated, type `brew install qt`. Then you should be able to run gem install capybara-webkit -v '1.0.0' successfully 
 1. Install postgreSQL
-Type `psql`into command line.Then you should see this
+Type `psql`into command line. Then you should see this
 ```
 psql (9.3.4)
 Type "help" for help.
