@@ -23,7 +23,7 @@ username=#
 Next to that type `ALTER ROLE "postgres" WITH CREATEDB`
 
 1. Install X virtual frame buffer
-    `sudo apt-get install xvfb`
+    `sudo apt-get install xvfb` <-- note this is from linux, not needed on OSX?
 1. `git checkout develop`
 1. Run `bundle install` to get the gems
 1. Run `bower install` to get remaining dependencies
