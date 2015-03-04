@@ -38,6 +38,8 @@ Next to that type `ALTER ROLE "postgres" WITH CREATEDB`
     bundle exec rake db:pages
     bundle exec rake db:import:emails[db/emails.csv]
     ```
+Note - the last might require the square brackets to be escaped ``` bundle exec rake db:import:emails\[db/emails.csv\]``` on some systems 
+
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
 If you hit problems, ask us on Slack chat.
 
