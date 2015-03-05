@@ -3,41 +3,35 @@ Notes on OSX installation
 
 In order to work on LocalSupport on Mac, please fork and clone the project.
 
-1.  Install [RVM](https://rvm.io/)
-1.  Install [Ruby 2.0.0](https://rvm.io/rubies/installing)
-1.  Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface)
-1. Clone the new forked repo onto your dev machine
-1. `cd LocalSupport`
-1. Install Qt webkit headers
-Install Homebrew (if you don't have it already). If you do have Homebrew, run `brew update`
-after brew is installed or updated, type `brew install qt`. This will allow you to install capybara-webkit -v '1.0.0' successfully 
-1. Install postgreSQL
-Type `psql`into command line. Then you should see this
+1. Install [RVM](https://rvm.io/).
+1. Install [Ruby 2.0.0](https://rvm.io/rubies/installing).
+1. Fork the http://github.com/AgileVentures/LocalSupport repo (fork button at top right of github web interface).
+1. Clone the new forked repo onto your dev machine.
+1. `cd LocalSupport`.
+1. Install Qt webkit headers.
+Install Homebrew (if you don't have it already). If you do have Homebrew, run `brew update` after brew is installed or updated, type `brew install qt`. This will allow you to install capybara-webkit -v '1.0.0' successfully.
+1. Install postgreSQL.
+Type `psql` into command line. Then you should see this:
 
-```
-psql (9.3.4)
-Type "help" for help.
-username=# 
-```
+        psql (9.3.4)
+        Type "help" for help.
+        username=#
+Next to that type `ALTER ROLE "postgres" WITH CREATEDB`.
+1. Install X virtual frame buffer:
+`sudo apt-get install xvfb` <-- note this is from linux, not needed on OSX?
+1. `git checkout develop`.
+1. Run `bundle install` to get the gems.
+1. Run `bower install` to get remaining dependencies.
+1. Run the following to get the database set up and import seed data:
 
-Next to that type `ALTER ROLE "postgres" WITH CREATEDB`
-
-1. Install X virtual frame buffer
-    `sudo apt-get install xvfb` <-- note this is from linux, not needed on OSX?
-1. `git checkout develop`
-1. Run `bundle install` to get the gems
-1. Run `bower install` to get remaining dependencies
-1. Run the following to get the database set up and import seed data
-
-    ```ruby
-    bundle exec rake db:create
-    bundle exec rake db:migrate
-    bundle exec rake db:categories
-    bundle exec rake db:seed
-    bundle exec rake db:cat_org_import
-    bundle exec rake db:pages
-    bundle exec rake db:import:emails[db/emails.csv]
-    ```
+        ruby
+        bundle exec rake db:create
+        bundle exec rake db:migrate
+        bundle exec rake db:categories
+        bundle exec rake db:seed
+        bundle exec rake db:cat_org_import
+        bundle exec rake db:pages
+        bundle exec rake db:import:emails[db/emails.csv]
 Note - the last might require the square brackets to be escaped ``` bundle exec rake db:import:emails\[db/emails.csv\]``` on some systems 
 
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
@@ -48,7 +42,7 @@ If you hit problems, ask us on Slack chat.
 Debian 7 users can follow these instructions to launch Xvfb as daemon : [[Xvfb-on-Debian-7]]
 
 ## Run locally
-and then in principle you can run rails server and see that app running locally.
+After that, in principle you can run rails server and see that app running locally.
 
 The db/seeds.rb task that you ran added some organizations and a test user that you can experiment with. Read that file for more information.
 
@@ -70,4 +64,4 @@ Issues
 -------
 
 * If you are having issues with PostgresQL - see [PostgreSQL install instructions](Installation#postgresql-install)
-* If you are having issues innstalling Qt webkit headers- see [capybara-webkit gem](Installation#capybara-webkit-gem)
+* If you are having issues installing Qt webkit headers- see [capybara-webkit gem](Installation#capybara-webkit-gem)
