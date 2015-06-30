@@ -96,6 +96,8 @@ We recommend installing: [http://postgresapp.com/](http://postgresapp.com/)
 
 2. Resolve this by running ```CREATE USER postgres CREATEDB;``` from the psql prompt (click the elephant icon and select "open psql" OR ```createuser -s -r postgres``` from command line if you have psql in your path
 
+3. [Read this](https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2) for more helpful hints on how to fine-tune DB permissions.
+
 Another error occurs on OSX without "host: localhost" in the database.yml
 `could not connect to server: No such file or directory
  Is the server running locally and accepting
