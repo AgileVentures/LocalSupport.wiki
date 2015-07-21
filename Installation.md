@@ -19,6 +19,8 @@ Another way to get started is to use Ubuntu with VirtualBox inside virtual machi
 
 ### Manual Installation _(the long way)_
 
+Below is Linux: for OSX please see [OSX Install](https://github.com/AgileVentures/LocalSupport/wiki/OSX-installation)
+
 In order to work on LocalSupport, please fork and clone the project.
 
 1. Install Ruby 2.0.0
