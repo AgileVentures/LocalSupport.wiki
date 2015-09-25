@@ -10,7 +10,7 @@
 
 ## Install
 
-### C9 _(the ultra fast way)
+### C9 _(the ultra short way)_
 
 https://c9.io/
 
