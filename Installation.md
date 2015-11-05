@@ -1,7 +1,4 @@
 1. [Install](Installation#install)
- - [Vagrant and VirtualBox](Installation#vagrant-and-virtualbox-the-short-way)
- - [Ubuntu and VirtualBox](Installation#ubuntu-and-virtualbox-the-medium-way)
- - [Manual Installation](Installation#manual-installation-the-long-way)
 2. [Run locally](Installation#run-locally)
 3. [Run tests](Installation#run-tests)
 4. [Issues](Installation#issues)
@@ -10,20 +7,9 @@
 
 ## Install
 
-### C9 _(the ultra short way)_
+### C9
 
-https://c9.io/
-
-### Vagrant and VirtualBox _(the short way)_
-The simplest way to get started is to use Vagrant with VirtualBox.  See the [Vagrant Install instructions](Installation-with-Vagrant).
-
-
-### Ubuntu and VirtualBox _(the medium way)_
-Another way to get started is to use Ubuntu with VirtualBox inside virtual machine (similar to VM used in CS169.x).  See the [Ubuntu Image Install instructions](Installation-from-Ubuntu-Image).
-
-### Manual Installation _(the long way)_
-
-Below is Linux: for OSX please see [OSX Install](https://github.com/AgileVentures/LocalSupport/wiki/OSX-installation)
+Below is Linux: for OSX please see [OSX Install](https://github.com/AgileVentures/LocalSupport/wiki/OSX-installation)  This should also work on C9: https://c9.io/
 
 In order to work on LocalSupport, please fork and clone the project.
 
