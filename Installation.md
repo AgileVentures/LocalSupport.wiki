@@ -7,7 +7,7 @@
 
 ## Install
 
-Below is Linux: for OSX please see [OSX Install](https://github.com/AgileVentures/LocalSupport/wiki/OSX-installation)  This should also work on C9: https://c9.io/ [C9 Install Notes](C9_install_notes)
+Below is Linux: for OSX please see [OSX Install](https://github.com/AgileVentures/LocalSupport/wiki/OSX-installation)  This should also work on C9: https://c9.io/ [C9 Install Notes](C9-install-notes)
 
 In order to work on LocalSupport, please fork and clone the project.
 
