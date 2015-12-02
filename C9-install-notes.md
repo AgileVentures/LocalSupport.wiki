@@ -42,8 +42,8 @@ To create a Cloud9 workspace to run LocalSupport:
     bundle exec rake db:pages
     bundle exec rake db:import:emails[db/emails.csv]
     ```
-1. Run locally with `rails s -b $IP -p $PORT` (in either a terminal or *run configuretion* window)
-1. Run the test (note the explicit call to xvfb when executing cucumber -- Cloud9 does not run with a X-server)
+1. Run locally with `rails s -b $IP -p $PORT` (in either a terminal or a *run configuration* window)
+1. Run the test (note the explicit call to xvfb when executing cucumber -- Cloud9 does not run an X-server)
 
     ```ruby
     bundle exec rake db:migrate RAILS_ENV=test  
@@ -62,8 +62,8 @@ At the time of this writing, all spec tests pass and only one cucumber scenario 
 
 Last week, I hit the 1GB disk quote limit of the free Cloud9 account while installing LocalSupport. I dug into that that and learned the following:
 
-- Cloud9 provides a 1GB virtual filesystem (dubbed 'none' in df output) for the user's data in which all the preinstalled software is represented as links into a shared filesystem. The user's data filesyste appears almost empty when a new workspace is created.
-- When I installed LocalSupport last week, I installed the version 2.0.0 of ruby to comply with the Gemfile, sinece the ruby preinstalled versions in Cloud9 are: ruby-1.9.3-p551, ruby-2.1.5, ruby-2.2.1, and I ended with the virtual filesystem nearly full before the 'create database' step. 
+- Cloud9 provides a 1GB virtual filesystem (dubbed 'none' in df output) for the user's data in which all the preinstalled software is represented as links into a shared filesystem. The user's data filesystem appears almost empty when a new workspace is created.
+- Last week, I had to install the version 2.0.0 of ruby specified in the LocalSupport Gemfile, since the ruby preinstalled versions in Cloud9 are: ruby-1.9.3-p551, ruby-2.1.5, ruby-2.2.1. I ended up with the virtual filesystem nearly full before the 'create database' step. 
 ```
 c9905557:~/workspace $ df -BM
 Filesystem               1M-blocks    Used Available Use% Mounted on
@@ -76,8 +76,8 @@ tmpfs                       26170M      0M    26170M   0% /sys/fs/cgroup
 tmpfs                       26170M      0M    26170M   0% /proc/kcore
 tmpfs                       26170M      0M    26170M   0% /proc/timer_stats
 ```
-- Note thet the ruby installation alone consumed almost half of my virtual disk.
-- I then tried to install with the preinstalled version 2.2.1. I had to adjust 2 files (Gemfile and database.yml). The resulting filesystems usage is:
+- Note that the ruby installation alone consumed almost half of my virtual disk.
+- I then tried to install LocalSupport in a new workspace using the preinstalled ruby version 2.2.1. I had to adjust 2 files (Gemfile and database.yml). The resulting filesystems usage is:
 
 ```
 c9905557:~/workspace (develop) $ df -BM
