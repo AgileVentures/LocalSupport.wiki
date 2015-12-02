@@ -9,7 +9,8 @@ To create a Cloud9 workspace to run LocalSupport:
     - **Choose a template:** Select the *Rails / Ruby* icon
     - Click the *Create workspace* button
 
-1. Make sure that the Gemfile refers to a Cloud9 preinstalled version of ruby. To learn which versions are preinstalled, type in the terminal window :`$ rvm list`. Edit the Gemfile to refer to one of the listed versions (see why in the last section).
+1. `git checkout develop`
+1. Make sure that the Gemfile refers to a Cloud9 preinstalled version of ruby. To learn which versions are preinstalled, type in the terminal window :`rvm list`. Edit the Gemfile to refer to one of the listed versions (see why in the last section).
     - For instance, the current ruby version is ruby-2.2.1. The Gemfile refers to version `ruby '2.0.0'` and must be change to `ruby '2.2.1'`.
 1. Install Qt webkit: 
 
@@ -25,12 +26,11 @@ To create a Cloud9 workspace to run LocalSupport:
     - Edit config/database.yml to add `template: template0` to development configuration, to get rid of a character set error
 1. Install X virtual frame buffer
 
-    `$ sudo apt-get install xvfb`
-1. `$ git checkout develop`
-1. Run `$ bundle install` to get the gems
-1. Run `$ selenium install` to download jars that this gem needs
-1. Run `$ bower install` to get the javascript dependencies
-1. Update the heroku tools (optional): `$ wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`
+    `sudo apt-get install xvfb`
+1. Run `bundle install` to get the gems
+1. Run `selenium install` to download jars that this gem needs
+1. Run `bower install` to get the javascript dependencies
+1. Update the heroku tools (optional): `wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`
 1. Run the following to get the database set up and import seed data
 
     ```ruby
