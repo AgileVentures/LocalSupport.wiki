@@ -22,7 +22,7 @@ In order to work on LocalSupport, please fork and clone the project.
     `sudo apt-get install xvfb`
 1. `git checkout develop`
 1. Run `bundle install` to get the gems
-1. Run `bower install` to get the javascript dependencies
+1. Run `npm install` to get the javascript dependencies
 1. Run the following to get the database set up and import seed data
 
     ```ruby
