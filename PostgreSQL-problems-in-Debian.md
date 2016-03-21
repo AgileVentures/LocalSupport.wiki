@@ -90,6 +90,7 @@ You need to set the locale of the `postgres` unix user to be en_US.UTF-8, before
         9.1     main      5432 down   postgres /var/lib/postgresql/9.1/main       /var/log/postgresql/postgresql-9.1-main.log
 
     This one is called `9.1 main`.
+    _NOTE_ On Ubuntu, the command is 'pg-lsclusters'.
 
 3. Drop the cluster
 
