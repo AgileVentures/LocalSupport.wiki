@@ -56,6 +56,25 @@ To create a Cloud9 workspace to run LocalSupport:
     bundle exec rake db:pages
     bundle exec rake db:import:emails[db/emails.csv]
     ```
+
+   You will probably have error with the creating the relevant schema. This is due to some configuration error with PostgreSql. Solution of interest can be found [(1) here](https://github.com/AgileVentures/LocalSupport/wiki/PostgreSQL-problems-in-Debian) and [(2) here](https://github.com/AgileVentures/LocalSupport/wiki/Installation#peer-authentication-fails-for-user-postgres). You should first drop the cluster as mentioned in (1) and then configure the user access privillages in pg_hba.conf and username mapping in pg_ident.conf. One way to successfully configure the line `pg_hba.conf` from
+
+    ```
+      # TYPE  DATABASE       USER            ADDRESS                 METHOD
+      local   all             all                                     peer
+    ```
+    to 
+
+    ```
+      # TYPE  DATABASE       USER            ADDRESS                 METHOD
+      local   all             all                                     trust
+    ```
+    and add a mapping in `pg_ident.conf`
+    ```
+    # MAPNAME       SYSTEM-USERNAME                                         PG-USERNAME
+    basic           ubuntu(or the username of your C9 instance)             postgres
+    ```
+
 1. Run locally with `rails s -b $IP -p $PORT` (in either a terminal or a *run configuration* window)
 
 1. Run the test (note the explicit call to `xvfb` when executing cucumber -- Cloud9 does not run an X-server)
