@@ -20,17 +20,12 @@ Next to that type `ALTER ROLE "postgres" WITH CREATEDB`.
 1. `git checkout develop`.
 1. Run `bundle install` to get the gems.
 1. Run `bower install` to get remaining dependencies.
-1. Run the following to get the database set up and import seed data:
+1. Run the following to get the database set up and import seed data (**Note:** `db:setup` is a custom task that invokes all required import and seeds. )
 
-        ruby
-        bundle exec rake db:create
-        bundle exec rake db:migrate
-        bundle exec rake db:categories
-        bundle exec rake db:seed
-        bundle exec rake db:cat_org_import
-        bundle exec rake db:pages
-        bundle exec rake db:import:emails[db/emails.csv]
-Note - the last might require the square brackets to be escaped ``` bundle exec rake db:import:emails\[db/emails.csv\]``` on some systems 
+    ```ruby
+    bundle exec rake db:create
+    bundle exec rake db:setup
+    ```
 
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
 If you hit problems, ask us on Slack chat.
