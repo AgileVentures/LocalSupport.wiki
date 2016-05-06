@@ -23,16 +23,11 @@ In order to work on LocalSupport, please fork and clone the project.
 1. `git checkout develop`
 1. Run `bundle install` to get the gems
 1. Run `npm install` to get the javascript dependencies
-1. Run the following to get the database set up and import seed data
+1. Run the following to get the database set up and import seed data (**Note:** `db:setup` is a custom task that invokes all required import and seeds. )
 
     ```ruby
     bundle exec rake db:create
-    bundle exec rake db:migrate
-    bundle exec rake db:categories
-    bundle exec rake db:seed
-    bundle exec rake db:cat_org_import
-    bundle exec rake db:pages
-    bundle exec rake db:import:emails[db/emails.csv]
+    bundle exec rake db:setup
     ```
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
 
