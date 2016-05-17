@@ -27,6 +27,7 @@ In order to work on LocalSupport, please fork and clone the project.
 
     ```ruby
     bundle exec rake db:create
+    bundle exec rake db:migrate
     bundle exec rake db:setup
     ```
 1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
