@@ -24,6 +24,7 @@ Next to that type `ALTER ROLE "postgres" WITH CREATEDB`.
 
     ```ruby
     bundle exec rake db:create
+    bundle exec rake db:migrate
     bundle exec rake db:setup
     ```
 
