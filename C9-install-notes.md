@@ -46,7 +46,13 @@ To create a Cloud9 workspace to run LocalSupport:
 
 1. Run `selenium install` to download jars that this gem needs
 
-1. Run `bower install` to get the javascript dependencies
+1. Get the javascript dependencies:
+
+    ```Shell
+    sudo apt-get install npm
+    npm install -g bower
+    bower install
+    ```
 
 1. *(optional)* Update the heroku tools : `wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`
 
