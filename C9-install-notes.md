@@ -61,11 +61,7 @@ To create a Cloud9 workspace to run LocalSupport:
     ```Shell
     bundle exec rake db:create
     bundle exec rake db:migrate
-    bundle exec rake db:categories                                          
-    bundle exec rake db:seed
-    bundle exec rake db:cat_org_import
-    bundle exec rake db:pages
-    bundle exec rake db:import:emails[db/emails.csv]
+    bundle exec rake db:setup
     ```
 
    You will probably have error with the creating the relevant schema. This is due to some configuration error with PostgreSql. Solution of interest can be found [(1) here](https://github.com/AgileVentures/LocalSupport/wiki/PostgreSQL-problems-in-Debian) and [(2) here](https://github.com/AgileVentures/LocalSupport/wiki/Installation#peer-authentication-fails-for-user-postgres). You should first drop the cluster as mentioned in (1) and then configure the user access privillages in pg_hba.conf and username mapping in pg_ident.conf. One way to successfully configure the line `pg_hba.conf` from
