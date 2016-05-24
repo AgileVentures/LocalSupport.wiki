@@ -42,6 +42,8 @@ To create a Cloud9 workspace to run LocalSupport:
 
 1. Run `bundle install` to get the gems
 
+ (*Note:* If your connection breaks during the process retry until all gems are installed.)
+
 1. Run `selenium install` to download jars that this gem needs
 
 1. Run `bower install` to get the javascript dependencies
