@@ -10,9 +10,12 @@ To create a Cloud9 workspace to run LocalSupport:
     - Click the *Create workspace* button
    
    If you get a message: `ruby-2.x.y is not installed.`, see next section to install that version of ruby.
+
+1. Update package cache: `sudo apt-get update`
    
     
 1. Change branch for development: `git checkout develop`
+
 
 1. Install Qt webkit ([source](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit)): 
 
