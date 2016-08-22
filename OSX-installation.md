@@ -28,7 +28,6 @@ Next to that type `ALTER ROLE "postgres" WITH CREATEDB`.
     bundle exec rake db:setup
     ```
 
-1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
 If you hit problems, ask us on Slack chat.
 
 [Note that rvm can be extremely helpful for managing ruby versions.  [Installing rvm on Ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm)]
