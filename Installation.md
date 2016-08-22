@@ -30,7 +30,6 @@ In order to work on LocalSupport, please fork and clone the project.
     bundle exec rake db:migrate
     bundle exec rake db:setup
     ```
-1. Follow the [Feature flags instructions](Feature-flags) so that incomplete features run.
 
 If you hit problems, review issues below, and ask us on Slack chat.
 
