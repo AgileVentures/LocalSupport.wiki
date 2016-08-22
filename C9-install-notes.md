@@ -92,8 +92,6 @@ To create a Cloud9 workspace to run LocalSupport:
     xvfb-run -a bundle exec cucumber
     ```
 
-You can also activate the [feature flags](https://github.com/AgileVentures/LocalSupport/wiki/Feature-flags).
-
 ## Installing another version of ruby in Cloud9
 
 If the ruby version specified in the LocalSupport gemfile does not match one of the preinstalled version on Cloud9, the following message is outputted:
