@@ -11,12 +11,13 @@ In order to work on LocalSupport on Mac, please fork and clone the project.
 1. Install Qt webkit headers.
 Install Homebrew (if you don't have it already). If you do have Homebrew, run `brew update` after brew is installed or updated, type `brew install qt`. This will allow you to install capybara-webkit -v '1.0.0' successfully.
 1. Install postgreSQL.
-Type `psql` into command line. Then you should see this:
+Type `psql -U postgres` into command line. Then you should see this:
 
         psql (9.3.4)
         Type "help" for help.
         username=#
-Next to that type `ALTER ROLE "postgres" WITH CREATEDB`.
+At the psql prompt (`=#`), type `ALTER USER postgres CREATEDB;`
+Type `\q` to exit psql
 1. `git checkout develop`.
 1. Run `bundle install` to get the gems.
 1. Run `bower install` to get remaining dependencies.
