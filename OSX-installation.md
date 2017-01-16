@@ -13,11 +13,11 @@ Install Homebrew (if you don't have it already). If you do have Homebrew, run `b
 1. Install postgreSQL.
 Type `psql -U postgres` into command line. Then you should see this:
 
-        psql (9.3.4)
+        psql (9.6.1)
         Type "help" for help.
-        username=#
-At the psql prompt (`=#`), type `ALTER USER postgres CREATEDB;`
-Type `\q` to exit psql
+        postgres=#
+At the psql prompt (`postgres=#`), type `ALTER USER postgres CREATEDB;`
+Then type `\q` to exit psql
 1. `git checkout develop`.
 1. Run `bundle install` to get the gems.
 1. Run `bower install` to get remaining dependencies.
