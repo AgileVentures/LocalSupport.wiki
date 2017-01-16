@@ -20,7 +20,7 @@ At the psql prompt (`postgres=#`), type `ALTER USER postgres CREATEDB;`
 Then type `\q` to exit psql
 1. `git checkout develop`.
 1. Run `bundle install` to get the gems.
-1. Run `bower install` to get remaining dependencies.
+1. Run `npm install` to get remaining dependencies.
 1. Run the following to get the database set up and import seed data (**Note:** `db:setup` is a custom task that invokes all required import and seeds. )
 
     ```ruby
