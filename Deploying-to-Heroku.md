@@ -1,3 +1,5 @@
+First setup `DEVISE_SECRET_KEY` as an env variable on your [heroku configuration](https://devcenter.heroku.com/articles/config-vars).
+
 Deploying your build to heroku is a good way to share your work with others. Deploying to heroku with LocalSupport now requires an extra step because we use bower. For a ruby app to use bower on heroku, it needs run two installations: first a node.js installation, and then a ruby installation. To enable this, you need to tell your heroku remote to use multiple buildpacks BEFORE your first deployment.
 
 ```
