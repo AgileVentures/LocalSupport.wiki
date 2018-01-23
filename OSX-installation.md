@@ -59,3 +59,38 @@ Issues
 
 * If you are having issues with PostgresQL - see [PostgreSQL install instructions](Installation#postgresql-install)
 * If you are having issues installing Qt webkit headers- see [capybara-webkit gem](Installation#capybara-webkit-gem)
+* If you are experiencing this error `/Users/yana/.rvm/gems/ruby-2.0.0-p643/gems/capybara-webkit-1.6.0/bin/webkit_server failed to start. (Capybara::Webkit::ConnectionError)`
+
+    Try the following steps:
+    
+    run `brew doctor`.
+
+    If it happens that one issues is:
+
+    ```
+    Having additional scripts in your path can confuse software installed via Homebrew if the config script 
+    overrides a system or Homebrew provided script of the same name.
+    ```
+
+    Check where your `qmake` is and if it is in the right place.
+
+    Then remove the paths from your $PATH that are wrong and:
+
+    ```
+    gem uninstall capybara-webkit
+    brew uninstall qt5
+    brew install qt5
+    brew linkapps qt5
+    brew link --force qt5
+    gem install capybara-webkit
+    ```
+
+    Now check that qmake is in the right place: 
+
+    ```
+    which qmake
+
+    /usr/local/bin/qmake
+
+    ```
+    And now your tests should pass. For more info please see [this](https://github.com/AgileVentures/LocalSupport/issues/204).
