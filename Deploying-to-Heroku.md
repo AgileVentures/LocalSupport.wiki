@@ -1,4 +1,4 @@
-WARNING - THE INFORMATION BELOW IS OUT OF DATE - PLEASE see https://github.com/AgileVentures/LocalSupport/blob/develop/docs/heroku.md
+**WARNING - THE INFORMATION BELOW IS OUT OF DATE - PLEASE** see https://github.com/AgileVentures/LocalSupport/blob/develop/docs/heroku.md
 
 
 First setup `DEVISE_SECRET_KEY` as an env variable on your [heroku app configuration](https://devcenter.heroku.com/articles/config-vars).
